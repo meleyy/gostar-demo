@@ -1,0 +1,626 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Crosswalk Bakery + Cafe · on the corner of Avila &amp; Osmeña, Cebu City</title>
+<meta name="description" content="Corner bakery and café in Capitol Site, Cebu City. Cebu Mango Nut Cake, Chocolate Cloud Cake, Chocnut Oreo Cheesecake by the slice, or whole to order on Messenger.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F2D6C9">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Overpass:wght@300..800&family=Overpass+Mono:wght@500;600&family=Parisienne&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "Crosswalk Bakery + Cafe",
+  "description": "Corner bakery and café in Capitol Site, Cebu City: cakes by the slice, whole cakes to order, coffee, eggdrop sandwiches, burgers and pasta.",
+  "telephone": "+639171635167",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Don Jose Avila St, corner Juana Osmeña St, Capitol Site",
+    "addressLocality": "Cebu City",
+    "postalCode": "6000",
+    "addressRegion": "Cebu",
+    "addressCountry": "PH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 10.3155332, "longitude": 123.8937774 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "10:00", "closes": "21:00" }
+  ],
+  "servesCuisine": ["Cakes", "Desserts", "Coffee", "Sandwiches", "Burgers", "Pasta"],
+  "paymentAccepted": "Cash, GCash",
+  "sameAs": ["https://www.facebook.com/crosswalkcafecebu/", "https://www.instagram.com/crosswalkbakery/"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.6", "reviewCount": "54" }
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Crosswalk Bakery + Cafe · on the corner of Avila &amp; Osmeña, Cebu City">
+<meta property="og:description" content="Corner bakery and café in Capitol Site, Cebu City. Cebu Mango Nut Cake, Chocolate Cloud Cake, Chocnut Oreo Cheesecake by the slice, or whole to order on Messenger.">
+<meta property="og:url" content="https://meleyy.github.io/gostar-demo/crosswalk-bakery-cebu/">
+<meta property="og:image" content="https://meleyy.github.io/gostar-demo/crosswalk-bakery-cebu/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<!-- LED dot patterns for the pedestrian signal -->
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="led-off" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r=".82" fill="#232221"/></pattern>
+    <pattern id="led-walk" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r=".9" fill="#B9F4E3"/></pattern>
+    <pattern id="led-hand" width="2.6" height="2.6" patternUnits="userSpaceOnUse"><circle cx="1.3" cy="1.3" r=".9" fill="#FF8550"/></pattern>
+  </defs>
+</svg>
+
+<div class="demo" id="demo" role="note">
+  <p><span class="demo__l">Website proposal by <strong>Go Star</strong> for Crosswalk Bakery + Cafe — unofficial preview</span><span class="demo__s">Proposal by <strong>Go Star</strong> for Crosswalk — unofficial preview</span></p>
+  <button class="demo__close" type="button" aria-label="Hide this notice"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg></button>
+</div>
+
+<!-- 1 · THE CORNER: street plates, wordmark, pedestrian signal -->
+<header class="corner" id="top">
+  <div class="plate plate--h" role="img" aria-label="Street sign: Don Jose Avila Street">
+    <span class="plate__name" aria-hidden="true">Don Jose Avila St</span>
+    <span class="plate__brgy" aria-hidden="true">Capitol Site</span>
+  </div>
+  <div class="plate plate--v" role="img" aria-label="Street sign: Juana Osmeña Street">
+    <span class="plate__name" aria-hidden="true">Juana Osmeña St</span>
+  </div>
+
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>
+    <span class="menu-btn__lines" aria-hidden="true"></span><span>Menu</span>
+  </button>
+
+  <div class="lot">
+    <a class="wordmark" href="#top" aria-label="Crosswalk Bakery and Cafe">
+      <svg class="mono" viewBox="0 0 40 48" aria-hidden="true"><path d="M9 4H3v40h6M31 4h6v40h-6"/><path d="M27.5 16.2A9.6 9.6 0 1 0 27.5 31.8"/></svg>
+      <span class="wordmark__txt">
+        <span class="wordmark__name">Crosswalk</span>
+        <span class="wordmark__sub">Bakery &amp; Cafe</span>
+      </span>
+    </a>
+    <p class="lot__line">Cakes by the slice, whole cakes to order, and a full kitchen. Capitol Site, Cebu City.</p>
+
+    <div class="signal" data-signal>
+      <div class="housing" aria-hidden="true">
+        <div class="lens lens--fig">
+          <svg class="fig" viewBox="4 3 52 52">
+            <rect x="4" y="3" width="52" height="52" fill="url(#led-off)"/>
+            <g class="fig__hand">
+              <rect class="fig__solid" x="18.4" y="12" width="4.8" height="20" rx="2.4"/>
+              <rect class="fig__solid" x="26.2" y="9.4" width="4.8" height="22" rx="2.4"/>
+              <rect class="fig__solid" x="33.9" y="11" width="4.9" height="21" rx="2.4"/>
+              <rect class="fig__solid" x="41.6" y="15.6" width="4.8" height="17" rx="2.4"/>
+              <rect class="fig__solid" x="18.4" y="27" width="28" height="19" rx="6"/>
+              <rect class="fig__solid" x="22" y="42" width="20.6" height="9.5" rx="2"/>
+              <path class="fig__line" d="M20.6 39.5L12.6 30" stroke-width="5.2"/>
+            </g>
+            <g class="fig__walk">
+              <circle class="fig__solid" cx="32.5" cy="9.5" r="5"/>
+              <path class="fig__line" d="M31.6 18.2L28.4 33.6" stroke-width="8.4"/>
+              <path class="fig__line" d="M31 20.4l-6.4 6.2-2.4 6.6" stroke-width="4.6"/>
+              <path class="fig__line" d="M31.6 20.6l5.2 6.6 4.8 3.2" stroke-width="4.6"/>
+              <path class="fig__line" d="M28.6 33.4l5.6 9.2 1.8 10.2" stroke-width="5.6"/>
+              <path class="fig__line" d="M28.2 33.6l-4.6 9.8-6.6 7.4" stroke-width="5.6"/>
+            </g>
+          </svg>
+        </div>
+        <div class="lens lens--num">
+          <span class="lens__label" data-sig-label>Mon–Sat · 10:00</span>
+          <span class="lens__digits"><span class="lens__in" data-sig-in>in</span><span data-sig-digits>10:00</span></span>
+        </div>
+      </div>
+      <p class="signal__note" data-sig-note>Open Monday to Saturday, 10:00–21:00</p>
+      <p class="sr-only" role="status" data-sig-sr></p>
+      <a class="sign-btn lot__cta" href="#order" data-order>Order a cake</a>
+    </div>
+  </div>
+</header>
+
+<div class="zebra" aria-hidden="true"></div>
+
+<main id="main">
+
+  <!-- 2 · THE CAKE CASE -->
+  <section class="case" id="cakes" aria-labelledby="case-title">
+    <div class="case__head">
+      <h2 class="case__title" id="case-title">The cake case</h2>
+      <p class="case__lede">By the slice, or whole to order. Tap a cake to pre-order it.</p>
+      <div class="case__nav">
+        <span class="case__count" aria-hidden="true"><b data-case-now>01</b> / <span data-case-total>06</span></span>
+        <button class="sq" type="button" data-case-prev aria-label="Previous cakes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12.5 4.5L7 10l5.5 5.5"/></svg></button>
+        <button class="sq" type="button" data-case-next aria-label="Next cakes"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M7.5 4.5L13 10l-5.5 5.5"/></svg></button>
+      </div>
+    </div>
+
+    <div class="glass">
+      <ul class="track" role="list" tabindex="0" aria-label="Cakes in the case. Scroll sideways." data-track>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Cebu Mango Nut Cake">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1688458297155-228a3b1e5b49?w=720&h=720&q=75&auto=format&fit=crop" alt="Mango cheesecake topped with cream and fresh mango" width="720" height="720"></span>
+            <span class="tent">
+              <span class="tent__tag">Bestseller</span>
+              <span class="tent__name">Cebu Mango Nut Cake</span>
+              <span class="tent__desc">Cheesecake on a rosquillos crust, Cebu mangoes, cashews.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Chocolate Cloud Cake">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1768260731727-275f15ed2556?w=720&h=720&q=75&auto=format&fit=crop" alt="Slice of chocolate cake under whipped cream" width="720" height="720"></span>
+            <span class="tent">
+              <span class="tent__tag tent__tag--new">New</span>
+              <span class="tent__name">Chocolate Cloud Cake</span>
+              <span class="tent__desc">Chocolate cake under a milky cream-cheese cloud.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Chocnut Oreo Cheesecake">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1630994210310-3b7c6d1bab48?w=720&h=720&q=75&auto=format&fit=crop" alt="Cookies and cream cheesecake" width="720" height="720" loading="lazy"></span>
+            <span class="tent">
+              <span class="tent__tag">Cheesecake</span>
+              <span class="tent__name">Chocnut Oreo Cheesecake</span>
+              <span class="tent__desc">Chocnut and Oreo, folded into a creamy cheesecake.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Swirled Chocolate Temptation">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1708649783472-34c67f8429d1?w=720&h=720&q=75&auto=format&fit=crop" alt="Chocolate and vanilla marbled cheesecake" width="720" height="720" loading="lazy"></span>
+            <span class="tent">
+              <span class="tent__tag">Cheesecake</span>
+              <span class="tent__name">Swirled Chocolate Temptation</span>
+              <span class="tent__desc">Marbled chocolate and vanilla cheesecake.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Carrot Cake">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1676300186098-9b5ae9916e3c?w=720&h=720&q=75&auto=format&fit=crop" alt="Layered carrot cake with cream cheese frosting" width="720" height="720" loading="lazy"></span>
+            <span class="tent">
+              <span class="tent__tag">House signature</span>
+              <span class="tent__name">Carrot Cake</span>
+              <span class="tent__desc">Layered with cream cheese frosting.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake">
+          <button class="cake__btn" type="button" data-cake="Red Velvet">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1586788680434-30d324b2d46f?w=720&h=720&q=75&auto=format&fit=crop" alt="Red velvet cake with white frosting" width="720" height="720" loading="lazy"></span>
+            <span class="tent">
+              <span class="tent__tag">House signature</span>
+              <span class="tent__name">Red Velvet</span>
+              <span class="tent__desc">The other one regulars always ask for.</span>
+              <span class="tent__foot"><span>Slice / Whole</span><span class="tent__go">Pre-order</span></span>
+            </span>
+          </button>
+        </li>
+        <li class="cake cake--more">
+          <div class="cake__static">
+            <span class="cake__ph"><img src="https://images.unsplash.com/photo-1558326567-98ae2405596b?w=720&h=720&q=75&auto=format&fit=crop" alt="French macarons in pastel colours" width="720" height="720" loading="lazy"></span>
+            <span class="tent">
+              <span class="tent__tag">Also in the case</span>
+              <span class="tent__name">Macarons &amp; small things</span>
+              <span class="tent__desc">French macarons, Nutella Velvet Tub, tablea brownie à la mode, tiramisu.</span>
+              <span class="tent__foot"><span>At the counter</span></span>
+            </span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3 · ORDER (drawer when JS runs) -->
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="order__scrim" data-order-close></div>
+    <div class="order__panel" role="dialog" aria-modal="true" aria-labelledby="order-title" tabindex="-1">
+      <div class="order__top">
+        <h2 class="order__title" id="order-title">Pre-order a whole cake</h2>
+        <button class="sq sq--line" type="button" data-order-close aria-label="Close the order"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+      </div>
+      <div class="order__mini" aria-hidden="true" data-mini><p><b>Box label</b><span data-mini-text></span></p></div>
+
+      <div class="order__body">
+        <figure class="lid">
+          <div class="label" aria-hidden="true">
+            <div class="label__brand">
+              <svg class="mono mono--sm" viewBox="0 0 40 48"><path d="M9 4H3v40h6M31 4h6v40h-6"/><path d="M27.5 16.2A9.6 9.6 0 1 0 27.5 31.8"/></svg>
+              <span>Crosswalk <i>Bakery &amp; Cafe</i></span>
+            </div>
+            <dl class="label__rows">
+              <div><dt>Cake</dt><dd data-l="cake">Cebu Mango Nut Cake</dd></div>
+              <div><dt>Size</dt><dd data-l="size">8″ round</dd></div>
+              <div><dt>Pick-up</dt><dd data-l="date" class="is-empty">day &amp; time</dd></div>
+              <div><dt>On top</dt><dd data-l="msg" class="is-empty">your message</dd></div>
+              <div><dt>For</dt><dd data-l="name" class="is-empty">your name</dd></div>
+            </dl>
+            <p class="label__foot">Don Jose Avila St cor. Juana Osmeña St <span class="sep">·</span> Cebu City</p>
+          </div>
+          <figcaption class="sr-only" aria-live="polite" data-l-sr></figcaption>
+        </figure>
+
+        <form class="form" id="cake-form" novalidate>
+          <div class="field">
+            <label class="field__label" for="f-cake">Cake</label>
+            <div class="select">
+              <select id="f-cake" name="cake" required>
+                <option>Cebu Mango Nut Cake</option>
+                <option>Chocolate Cloud Cake</option>
+                <option>Chocnut Oreo Cheesecake</option>
+                <option>Swirled Chocolate Temptation</option>
+                <option>Carrot Cake</option>
+                <option>Red Velvet</option>
+              </select>
+            </div>
+          </div>
+
+          <fieldset class="field">
+            <legend class="field__label">Size</legend>
+            <div class="sizes">
+              <label class="size"><input type="radio" name="size" value="6″" data-serves="serves 6–8"><span><b>6″</b><small>serves 6–8</small></span></label>
+              <label class="size"><input type="radio" name="size" value="8″" data-serves="serves 10–12" checked><span><b>8″</b><small>serves 10–12</small></span></label>
+              <label class="size"><input type="radio" name="size" value="10″" data-serves="serves 16–20"><span><b>10″</b><small>serves 16–20</small></span></label>
+            </div>
+          </fieldset>
+
+          <div class="field field--two">
+            <div>
+              <label class="field__label" for="f-date">Pick-up day</label>
+              <div class="date is-empty"><input class="input" type="date" id="f-date" name="date" required><span class="date__ph" aria-hidden="true">Choose a day</span></div>
+            </div>
+            <div>
+              <label class="field__label" for="f-time">Around</label>
+              <div class="select">
+                <select id="f-time" name="time">
+                  <option>10:00</option><option>11:00</option><option>12:00</option><option>13:00</option><option selected>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option><option>18:00</option><option>19:00</option><option>20:00</option>
+                </select>
+              </div>
+            </div>
+            <p class="field__err" data-err="date" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-msg">Message on the cake <span class="opt">optional</span></label>
+            <div class="count">
+              <input class="input" type="text" id="f-msg" name="message" maxlength="32" placeholder="Happy 7th, Bea!" autocomplete="off">
+              <span class="count__n" data-count>0/32</span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-name">Your first name</label>
+            <input class="input" type="text" id="f-name" name="name" required autocomplete="given-name" placeholder="Ana">
+            <p class="field__err" data-err="name" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="f-notes">Notes <span class="opt">optional</span></label>
+            <textarea class="input" id="f-notes" name="notes" rows="2" placeholder="Allergies, candles, a colour for the lettering…"></textarea>
+          </div>
+          <p class="order__note order__note--body">We reply to confirm the price before we bake. Cash and GCash. Pick-up Monday to Saturday.</p>
+        </form>
+      </div>
+
+      <div class="order__foot">
+        <button class="sign-btn sign-btn--block" type="submit" form="cake-form">Send on Messenger</button>
+        <p class="order__alt"><a href="sms:+639171635167" data-sms>Text it to 0917 163 5167</a><span aria-hidden="true">·</span><button type="button" class="link" data-copy="cake">Copy order</button></p>
+        <p class="order__note">We reply to confirm the price before we bake. Cash and GCash. Pick-up Monday to Saturday.</p>
+        <p class="order__done" role="status" aria-live="polite" data-done="cake"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4 · THE CAFÉ -->
+  <section class="cafe" id="cafe" aria-labelledby="cafe-title">
+    <div class="cafe__story">
+      <h2 class="h2" id="cafe-title">A home cake shop that grew a corner café</h2>
+      <div class="cafe__text">
+        <p>Crosswalk began as a home-based cake shop, baking made-to-order cakes for birthdays and special occasions. Today it is a small mom-and-pop café on the corner of Avila and Osmeña, with a full kitchen behind the cake case.</p>
+        <p>Peach walls, sage velvet and terracotta leather chairs, marble tables on a terrazzo floor. Everything on the menu is cooked to order.</p>
+        <ul class="facts" role="list">
+          <li><b>No Wi-Fi,</b> on purpose. Talk to each other.</li>
+          <li><b>Cash &amp; GCash</b> at the counter.</li>
+          <li><b>GrabFood</b> when you can’t cross over.</li>
+        </ul>
+      </div>
+      <figure class="cafe__ph">
+        <img src="https://images.unsplash.com/photo-1760175445000-0e01e193d1cd?w=900&h=1100&q=75&auto=format&fit=crop" alt="Latte with leaf latte art" width="900" height="1100" loading="lazy">
+      </figure>
+    </div>
+
+    <div class="board" id="menu-board" aria-labelledby="board-title">
+      <div class="board__head">
+        <h3 class="board__title" id="board-title">On the menu</h3>
+        <p class="board__sub">Kitchen open all day</p>
+      </div>
+      <div class="board__cols">
+        <section class="dish" aria-labelledby="d1">
+          <h4 class="dish__t" id="d1">Eggdrop sandwiches</h4>
+          <p class="dish__i">Korean-style: fluffy scrambled eggs and cheese in thick buttered brioche, with a sweet egg drop sauce.</p>
+          <ul class="dish__l" role="list">
+            <li>Ham Heaven</li><li>Bacon Bonanza</li><li>Spam Slam</li><li>Katsu Chicken Crunch</li><li>Garlic Herb Butter Shrimp</li>
+          </ul>
+        </section>
+        <section class="dish" aria-labelledby="d2">
+          <h4 class="dish__t" id="d2">Burgers</h4>
+          <p class="dish__i">Half-pound beef patty on a toasted homemade brioche bun, with fries.</p>
+          <ul class="dish__l" role="list">
+            <li>Crosswalk Burger <small>bacon, pickles, cheese</small></li>
+            <li>Kimchi Burger <small>kimchi, gochujang</small></li>
+            <li>Miso Mushroom Melt <small>miso, mushrooms, melted cheese</small></li>
+            <li>Hawaiian BBQ Bliss <small>bacon, pineapple, BBQ-sriracha</small></li>
+            <li>Teriyaki Zen <small>teriyaki, furikake</small></li>
+          </ul>
+        </section>
+        <section class="dish" aria-labelledby="d3">
+          <h4 class="dish__t" id="d3">Mains &amp; pasta</h4>
+          <ul class="dish__l" role="list">
+            <li>Sriracha Ribs <small>the best-seller</small></li>
+            <li>Lengua Royale <small>ox tongue, creamy mushroom sauce</small></li>
+            <li>Miso Mushroom Salisbury Steak</li>
+            <li>Chicken Parmigiana</li>
+            <li>Kimchi Carbonara <small>house kimchi</small></li>
+            <li>D-Chan Pasta <small>Chinese-style fusion</small></li>
+          </ul>
+        </section>
+        <section class="dish" aria-labelledby="d4">
+          <h4 class="dish__t" id="d4">Drinks</h4>
+          <ul class="dish__l" role="list">
+            <li>Espresso Fizz <small>original or strawberry</small></li>
+            <li>Salted Caramel Mango Milkshake</li>
+            <li>White Rabbit Milkshake</li>
+            <li>Choco Mint Latte</li>
+            <li>Matcha &amp; Hojicha</li>
+            <li>Affogato</li>
+          </ul>
+        </section>
+        <section class="dish" aria-labelledby="d5">
+          <h4 class="dish__t" id="d5">Sweets</h4>
+          <ul class="dish__l" role="list">
+            <li>French Macarons</li>
+            <li>Nutella Velvet Tub</li>
+            <li>Tablea Brownie à la Mode</li>
+            <li>Tiramisu</li>
+            <li>Any cake from the case, by the slice</li>
+          </ul>
+        </section>
+      </div>
+      <p class="board__foot">Prices at the counter, or ask us on <a href="https://m.me/crosswalkcafecebu" target="_blank" rel="noopener">Messenger</a>.</p>
+    </div>
+  </section>
+
+  <div class="terrazzo" aria-hidden="true"></div>
+
+  <!-- 5 · RESERVE THE CORNER -->
+  <section class="reserve" id="events" aria-labelledby="reserve-title">
+    <div class="reserve__in">
+      <div class="reserve__copy">
+        <h2 class="h2 h2--light" id="reserve-title">Reserve the corner</h2>
+        <p>Birthdays, bridal and baby showers, a team merienda: host a small private event at the café. Tell us the date and how many are coming, and we’ll reply on Messenger with what we can set up, from a whole cake to party trays.</p>
+        <figure class="reserve__ph">
+          <img src="https://images.unsplash.com/photo-1562023693-ca3a992c9ea6?w=900&h=900&q=75&auto=format&fit=crop" alt="Slices of cake on a white cake stand" width="900" height="900" loading="lazy">
+        </figure>
+      </div>
+
+      <form class="form form--dark" id="event-form" novalidate>
+        <fieldset class="field">
+          <legend class="field__label">Occasion</legend>
+          <div class="opts">
+            <label class="opt-r"><input type="radio" name="type" value="Birthday" required><span>Birthday</span></label>
+            <label class="opt-r"><input type="radio" name="type" value="Bridal or baby shower"><span>Shower</span></label>
+            <label class="opt-r"><input type="radio" name="type" value="Anniversary"><span>Anniversary</span></label>
+            <label class="opt-r"><input type="radio" name="type" value="Team merienda"><span>Team merienda</span></label>
+            <label class="opt-r"><input type="radio" name="type" value="Something else"><span>Other</span></label>
+          </div>
+          <p class="field__err" data-err="type" aria-live="polite"></p>
+        </fieldset>
+
+        <div class="field field--two">
+          <div>
+            <label class="field__label" for="e-date">Date</label>
+            <div class="date is-empty"><input class="input" type="date" id="e-date" name="date" required><span class="date__ph" aria-hidden="true">Choose a date</span></div>
+          </div>
+          <div>
+            <span class="field__label" id="e-guests-l">Guests</span>
+            <div class="stepper" role="group" aria-labelledby="e-guests-l">
+              <button type="button" data-step="-1" aria-label="Fewer guests">−</button>
+              <input type="number" id="e-guests" name="guests" value="12" min="2" max="60" inputmode="numeric" aria-labelledby="e-guests-l">
+              <button type="button" data-step="1" aria-label="More guests">+</button>
+            </div>
+          </div>
+          <p class="field__err" data-err="evdate" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="e-time">Time of day</label>
+          <div class="select">
+            <select id="e-time" name="time">
+              <option>Late morning, 10:00–12:00</option>
+              <option>Lunch, 12:00–14:00</option>
+              <option selected>Afternoon merienda, 14:00–17:00</option>
+              <option>Early evening, 17:00–21:00</option>
+            </select>
+          </div>
+        </div>
+
+        <fieldset class="field">
+          <legend class="field__label">Add to the request <span class="opt">optional</span></legend>
+          <div class="checks">
+            <label class="chk"><input type="checkbox" name="extra" value="a whole cake"><span>A whole cake</span></label>
+            <label class="chk"><input type="checkbox" name="extra" value="party trays"><span>Party trays</span></label>
+          </div>
+        </fieldset>
+
+        <div class="field">
+          <label class="field__label" for="e-name">Your first name</label>
+          <input class="input" type="text" id="e-name" name="name" required autocomplete="given-name" placeholder="Joy">
+          <p class="field__err" data-err="evname" aria-live="polite"></p>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="e-notes">Anything else <span class="opt">optional</span></label>
+          <textarea class="input" id="e-notes" name="notes" rows="2" placeholder="Theme colours, dietary needs, budget…"></textarea>
+        </div>
+
+        <button class="sign-btn sign-btn--light sign-btn--block" type="submit">Send request on Messenger</button>
+        <p class="order__alt order__alt--dark"><a href="tel:+639171635167">Or call 0917 163 5167</a><span aria-hidden="true">·</span><button type="button" class="link" data-copy="event">Copy request</button></p>
+        <p class="order__done" role="status" aria-live="polite" data-done="event"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- 6 · NOTES ON THE MARBLE -->
+  <section class="notes" id="reviews" aria-labelledby="notes-title">
+    <div class="notes__head">
+      <p class="notes__score"><span class="notes__num">4.6</span><span class="notes__of">out of 5</span></p>
+      <h2 class="notes__title" id="notes-title"><a href="https://www.google.com/maps?cid=11249487517682179251" target="_blank" rel="noopener">54 reviews on Google Maps</a></h2>
+    </div>
+    <ul class="notes__list" role="list">
+      <li class="note">
+        <blockquote><p>“…a cozy 60’s diner vibe, decked out in soothing pastel colors…”</p></blockquote>
+        <p class="note__by">Carlo A. <span>Google review <span class="sep">·</span> 5/5</span></p>
+      </li>
+      <li class="note">
+        <blockquote><p>“Portion is also generous, the price is very reasonable. Service is fast and the staff are very friendly.”</p></blockquote>
+        <p class="note__by">Maries N. <span>Google review <span class="sep">·</span> 5/5</span></p>
+      </li>
+      <li class="note">
+        <blockquote><p>“Their French macarons are truly delightful.”</p></blockquote>
+        <p class="note__by">Miriam O. <span>Local Guide <span class="sep">·</span> 5/5</span></p>
+      </li>
+    </ul>
+  </section>
+
+  <div class="zebra zebra--b" aria-hidden="true"></div>
+
+  <!-- 7 · FIND US -->
+  <section class="find" id="visit" aria-labelledby="find-title">
+    <div class="find__map">
+      <svg class="plan" viewBox="0 0 520 520" role="img" aria-labelledby="plan-t plan-d">
+        <title id="plan-t">Plan of the corner</title>
+        <desc id="plan-d">Crosswalk Bakery + Cafe stands on the corner where Don Jose Avila Street meets Juana Osmeña Street, Capitol Site, Cebu City.</desc>
+        <rect class="plan__ground" width="520" height="520"/>
+        <!-- blocks -->
+        <rect class="plan__block" x="0" y="0" width="292" height="196"/>
+        <rect class="plan__block" x="376" y="0" width="144" height="196"/>
+        <rect class="plan__block" x="376" y="280" width="144" height="240"/>
+        <rect class="plan__block plan__block--here" x="0" y="280" width="292" height="240"/>
+        <!-- roads -->
+        <rect class="plan__road" x="292" y="0" width="84" height="520"/>
+        <rect class="plan__road" x="0" y="196" width="520" height="84"/>
+        <path class="plan__lane" d="M334 0v186M334 290v230M0 238h282M386 238h134"/>
+        <!-- zebra crossings -->
+        <g class="plan__zebra">
+          <rect x="298" y="286" width="72" height="8"/><rect x="298" y="300" width="72" height="8"/><rect x="298" y="314" width="72" height="8"/><rect x="298" y="328" width="72" height="8"/>
+          <rect x="298" y="182" width="72" height="8"/><rect x="298" y="168" width="72" height="8"/><rect x="298" y="154" width="72" height="8"/><rect x="298" y="140" width="72" height="8"/>
+          <rect x="278" y="202" width="8" height="72"/><rect x="264" y="202" width="8" height="72"/><rect x="250" y="202" width="8" height="72"/><rect x="236" y="202" width="8" height="72"/>
+          <rect x="382" y="202" width="8" height="72"/><rect x="396" y="202" width="8" height="72"/><rect x="410" y="202" width="8" height="72"/><rect x="424" y="202" width="8" height="72"/>
+        </g>
+        <!-- street plates on the map -->
+        <g class="plan__plate">
+          <rect x="24" y="222" width="188" height="32" rx="4"/>
+          <rect class="plan__plate-in" x="27" y="225" width="182" height="26" rx="2.5"/>
+          <text x="118" y="243" text-anchor="middle">DON JOSE AVILA ST</text>
+        </g>
+        <g class="plan__plate">
+          <rect x="318" y="372" width="32" height="132" rx="4"/>
+          <rect class="plan__plate-in" x="321" y="375" width="26" height="126" rx="2.5"/>
+          <text x="338" y="438" text-anchor="middle" transform="rotate(-90 338 438)">JUANA OSMEÑA ST</text>
+        </g>
+        <!-- the café -->
+        <g class="plan__here">
+          <rect x="196" y="280" width="96" height="96"/>
+          <path class="plan__mono" d="M224 306h-6v44h6M264 306h6v44h-6M256.5 318.8a10.6 10.6 0 1 0 0 18.4"/>
+        </g>
+        <text class="plan__label" x="182" y="326" text-anchor="end">CROSSWALK</text>
+        <text class="plan__small" x="181" y="343" text-anchor="end">BAKERY &amp; CAFE</text>
+        <text class="plan__small plan__small--muted" x="146" y="468" text-anchor="middle">THE CHOCOLATE LEAF</text>
+        <!-- signal post -->
+        <circle class="plan__post" cx="292" cy="280" r="5"/>
+      </svg>
+    </div>
+
+    <div class="find__info">
+      <h2 class="h2" id="find-title">On the corner of Avila &amp; Osmeña</h2>
+      <address class="find__addr">Don Jose Avila St, corner Juana Osmeña St<br>Capitol Site, Cebu City 6000</address>
+      <p class="find__way">Look for the white building with gold lettering and sea-green window frames, at The Chocolate Leaf.</p>
+
+      <table class="hours" aria-label="Opening hours, Manila time">
+        <tbody>
+          <tr data-day="1"><th scope="row">Monday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="2"><th scope="row">Tuesday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="3"><th scope="row">Wednesday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="4"><th scope="row">Thursday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="5"><th scope="row">Friday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="6"><th scope="row">Saturday</th><td>10:00 – 21:00</td></tr>
+          <tr data-day="0"><th scope="row">Sunday</th><td>Closed</td></tr>
+        </tbody>
+      </table>
+
+      <a class="sign-btn" href="https://www.google.com/maps/search/?api=1&amp;query=Crosswalk%20Bakery%20%2B%20Cafe%2C%20Don%20Jose%20Avila%20St%20corner%20Juana%20Osme%C3%B1a%20St%2C%20Capitol%20Site%2C%20Cebu%20City" target="_blank" rel="noopener">Get directions</a>
+      <ul class="find__lines" role="list">
+        <li><span>Call or text</span><a href="tel:+639171635167">0917 163 5167</a></li>
+        <li><span>Message</span><a href="https://m.me/crosswalkcafecebu" target="_blank" rel="noopener">m.me/crosswalkcafecebu</a></li>
+        <li><span>Follow</span><a href="https://www.instagram.com/crosswalkbakery/" target="_blank" rel="noopener">@crosswalkbakery</a></li>
+        <li><span>Access</span>Wheelchair-accessible entrance</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="foot__mark">Crosswalk <span>Bakery &amp; Cafe</span></p>
+    <p>Don Jose Avila St cor. Juana Osmeña St, Capitol Site, Cebu City <span class="sep">·</span> <a href="tel:+639171635167">0917 163 5167</a> <span class="sep">·</span> <a href="https://www.facebook.com/crosswalkcafecebu/" target="_blank" rel="noopener">Facebook</a> <span class="sep">·</span> <a href="https://www.instagram.com/crosswalkbakery/" target="_blank" rel="noopener">Instagram</a></p>
+    <p class="foot__credit">Website proposal by Go Star. Unofficial preview, not the official Crosswalk website.</p>
+  </div>
+</footer>
+
+<!-- signal bar: the signal, shrunk -->
+<nav class="bar" aria-label="Quick actions" data-bar>
+  <a class="bar__sig" href="#visit" data-bar-sig aria-label="Opening hours">
+    <span class="bar__lens" aria-hidden="true">
+      <svg class="bar__fig bar__fig--walk" viewBox="4 3 52 52"><circle cx="32.5" cy="9.5" r="5.4"/><path d="M31.6 18.2L28.4 33.6" stroke-width="9"/><path d="M31 20.4l-6.4 6.2-2.4 6.6M31.6 20.6l5.2 6.6 4.8 3.2" stroke-width="5"/><path d="M28.6 33.4l5.6 9.2 1.8 10.2M28.2 33.6l-4.6 9.8-6.6 7.4" stroke-width="6"/></svg>
+      <svg class="bar__fig bar__fig--hand" viewBox="4 3 52 52"><rect x="18.4" y="12" width="4.8" height="20" rx="2.4"/><rect x="26.2" y="9.4" width="4.8" height="22" rx="2.4"/><rect x="33.9" y="11" width="4.9" height="21" rx="2.4"/><rect x="41.6" y="15.6" width="4.8" height="17" rx="2.4"/><rect x="18.4" y="27" width="28" height="19" rx="6"/><rect x="22" y="42" width="20.6" height="9.5" rx="2"/><path d="M20.6 39.5L12.6 30" stroke-width="5.2"/></svg>
+    </span>
+    <span class="bar__txt"><span class="bar__label" data-bar-label>Opens</span><span class="bar__digits" data-bar-digits>--:--</span></span>
+  </a>
+  <a class="bar__mark" href="#top" aria-label="Back to top">Crosswalk</a>
+  <a class="sign-btn bar__order" href="#order" data-order>Order a cake</a>
+  <a class="bar__call" href="tel:+639171635167" aria-label="Call 0917 163 5167"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M6.4 2.8l2 3.8-1.9 1.5a10.4 10.4 0 0 0 5.4 5.4l1.5-1.9 3.8 2-.9 3.4C9.1 17 3 10.9 3 3.7z"/></svg></a>
+</nav>
+
+<!-- discreet menu -->
+<div class="menu" id="menu" hidden>
+  <div class="menu__in">
+    <div class="menu__top">
+      <a class="menu__mark" href="#top" aria-label="Crosswalk, back to top">Crosswalk</a>
+      <button class="sq sq--line" type="button" data-menu-close aria-label="Close menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15"/></svg></button>
+    </div>
+    <nav aria-label="Sections">
+      <ol class="menu__list">
+        <li><a href="#cakes">The cake case</a></li>
+        <li><a href="#order" data-order>Pre-order a cake</a></li>
+        <li><a href="#cafe">The café &amp; menu</a></li>
+        <li><a href="#events">Reserve the corner</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#visit">Find us</a></li>
+      </ol>
+    </nav>
+    <p class="menu__foot"><a href="tel:+639171635167">0917 163 5167</a> <span class="sep">·</span> <a href="https://m.me/crosswalkcafecebu" target="_blank" rel="noopener">Messenger</a></p>
+  </div>
+</div>
+
+<script src="app.js" defer></script>
+</body>
+</html>
