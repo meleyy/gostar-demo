@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Tacos del Carmen · Oaxaca</title>
+<meta name="description" content="Tacos del Carmen: tortillas hechas a mano sobre comal de barro, esquina Jesús Carranza y García Vigil, frente al Carmen Alto, Oaxaca. Lunes a sábado (menos miércoles), 7:30 a 14:00.">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Karla:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Tacos del Carmen",
+  "servesCuisine": ["Oaxacan", "Mexican"],
+  "description": "Puesto familiar de tacos al comal: tortillas hechas a mano sobre comal de barro y brasas de encino.",
+  "telephone": "+52 951 361 5244",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Jesús Carranza 110, esq. García Vigil, Centro",
+    "addressLocality": "Oaxaca de Juárez",
+    "addressRegion": "Oax.",
+    "postalCode": "68000",
+    "addressCountry": "MX"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 17.066943, "longitude": -96.727249 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday", "Tuesday", "Thursday", "Friday", "Saturday"],
+    "opens": "07:30",
+    "closes": "14:00"
+  }],
+  "sameAs": ["https://www.facebook.com/tacosdelcarmen/", "https://www.instagram.com/carmentacosdel/"]
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tacos del Carmen · Oaxaca">
+<meta property="og:description" content="Tacos del Carmen: tortillas hechas a mano sobre comal de barro, esquina Jesús Carranza y García Vigil, frente al Carmen Alto, Oaxaca. Lunes a sábado (menos miércoles), 7:30 a 14:00.">
+<meta property="og:url" content="https://meleyy.github.io/gostar-demo/tacos-del-carmen-oaxaca/">
+<meta property="og:image" content="https://meleyy.github.io/gostar-demo/tacos-del-carmen-oaxaca/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#orden" data-i18n="skip">Ir a «Arma tu orden»</a>
+
+<div class="demo" data-demo role="note">
+  <p><span class="demo__long" data-i18n="demo">Propuesta de sitio web hecha por Go Star para Tacos del Carmen — vista previa no oficial</span><span class="demo__short" data-i18n="demoShort">Propuesta de Go Star · vista previa no oficial</span></p>
+  <button type="button" class="demo__x" data-demo-close data-i18n-aria="demoClose" aria-label="Cerrar el aviso">&times;</button>
+</div>
+
+<header class="chalk">
+  <p class="chalk__addr"><span data-i18n="addr1">Jesús Carranza 110, esq. García Vigil</span><span class="chalk__sep" aria-hidden="true"> · </span><span data-i18n="addr2">frente al Carmen Alto</span><span class="chalk__sep" aria-hidden="true"> · </span><span>Oaxaca</span></p>
+  <div class="lang" role="group" aria-label="Idioma / Language">
+    <button type="button" data-lang="es" aria-pressed="true" lang="es">ES</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+  </div>
+</header>
+
+<main>
+  <!-- Le comal + la commande : la colonne du comal reste collée sur desktop -->
+  <section class="stage" aria-labelledby="nombre">
+    <div class="stage__comal">
+      <div class="comal" data-comal>
+        <svg class="comal__svg" viewBox="0 0 640 640" aria-hidden="true" focusable="false" data-comal-svg></svg>
+        <div class="comal__face">
+          <h1 id="nombre" class="comal__name"><span class="l1">Tacos del</span> <span class="l2">Carmen</span></h1>
+          <span class="comal__rule" aria-hidden="true"></span>
+          <p class="comal__status" data-status aria-live="polite">Abierto · hasta las 14:00</p>
+        </div>
+        <ol class="comal__chips" data-chips aria-hidden="true"></ol>
+      </div>
+    </div>
+
+    <div class="stage__side">
+      <div class="facts">
+        <p data-i18n="fact1">Tortillas hechas a mano, al momento, sobre comal de barro y brasas de encino.</p>
+        <p data-i18n="fact2">Receta de la familia, casi 50 años en la misma esquina.</p>
+        <p><a class="quiet" href="#dicen"><span data-i18n="fact3">4,5 en Google · 817 reseñas</span></a></p>
+        <p class="facts__go"><a href="#orden"><span aria-hidden="true">→ </span><span data-i18n="goOrder">Arma tu orden</span></a></p>
+      </div>
+
+      <div class="order" id="orden" tabindex="-1" aria-labelledby="orden-t">
+        <h2 id="orden-t" class="order__t" data-i18n="orderT">Arma tu orden</h2>
+        <p class="order__hint" data-i18n="orderHint">Toca una tortilla y la ponemos en el comal. Sin precios aquí: te confirman el total por WhatsApp.</p>
+        <ul class="tortillas" data-tortillas></ul>
+
+        <div class="paper" aria-labelledby="paper-t">
+          <h3 id="paper-t" class="paper__t"><span data-i18n="paperT">Tu orden</span> <span class="paper__n" data-count-text></span></h3>
+          <ul class="paper__list" data-list aria-live="polite"></ul>
+          <p class="paper__empty" data-empty data-i18n="empty">Todavía nada. Toca una tortilla.</p>
+
+          <form class="paper__form" data-form novalidate>
+            <div class="field">
+              <label for="f-name" data-i18n="fName">Tu nombre</label>
+              <input id="f-name" name="name" type="text" autocomplete="given-name" maxlength="40">
+            </div>
+            <fieldset class="field field--mode">
+              <legend data-i18n="fMode">¿Cómo lo quieres?</legend>
+              <label><input type="radio" name="mode" value="llevar" checked> <span data-i18n="mLlevar">Para llevar</span></label>
+              <label><input type="radio" name="mode" value="aqui"> <span data-i18n="mAqui">Para comer aquí</span></label>
+            </fieldset>
+            <div class="field">
+              <label for="f-note" data-i18n="fNote">Nota</label>
+              <textarea id="f-note" name="note" rows="2" maxlength="200" data-i18n-ph="fNotePh" placeholder="Sin cebolla, paso a las 9:00…"></textarea>
+            </div>
+            <a class="send" data-send href="https://wa.me/529513615244" target="_blank" rel="noopener" aria-disabled="true">
+              <span data-i18n="send">Mandar por WhatsApp</span>
+            </a>
+            <p class="paper__small" data-i18n="small">También puedes enseñar esta lista en el puesto.</p>
+            <p class="paper__small paper__closed" data-closed-note hidden></p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- mobile : le bord du comal dépasse en bas de l'écran pendant qu'on choisit -->
+    <div class="peek" data-peek aria-hidden="true">
+      <svg class="peek__svg" viewBox="0 0 400 96" preserveAspectRatio="xMidYMax meet" focusable="false" data-peek-svg></svg>
+      <ol class="peek__chips" data-peek-chips></ol>
+    </div>
+  </section>
+
+  <section class="menu" id="que-hay" aria-labelledby="menu-t">
+    <figure class="bleed">
+      <img src="https://images.unsplash.com/photo-1586995470348-538662ff03d3?w=1800&q=80&auto=format&fit=crop" alt="Mujer cocinando sobre un comal puesto en un fogón de leña" data-i18n-alt="img1Alt" loading="lazy" width="1800" height="1200">
+      <figcaption data-i18n="img1Cap">Comal sobre fuego de leña. Foto ilustrativa, no es el puesto.</figcaption>
+    </figure>
+
+    <div class="menu__in">
+      <header class="menu__head">
+        <h2 id="menu-t" class="menu__t" data-i18n="menuT">Qué hay</h2>
+        <p class="menu__lead" data-i18n="menuLead">La carta es corta y cambia poco. Si algo se acaba, se acabó: mejor temprano.</p>
+        <p class="salsas"><span class="dot dot--roja" aria-hidden="true"></span><span data-i18n="salsaR">salsa roja</span> <span class="dot dot--verde" aria-hidden="true"></span><span data-i18n="salsaV">salsa verde</span> <span class="salsas__t" data-i18n="salsaT">en el mostrador, para todo</span></p>
+      </header>
+      <div class="menu__groups" data-menu></div>
+    </div>
+  </section>
+
+  <section class="corner" id="esquina" aria-labelledby="corner-t">
+    <div class="corner__in">
+      <div class="corner__text">
+        <h2 id="corner-t" class="corner__t" data-i18n="cornerT">La esquina</h2>
+        <p class="corner__lead" data-i18n="cornerLead">Jesús Carranza 110, en la esquina con García Vigil, frente al templo del Carmen Alto. Sin letrero: busca el toldo blanco y el humo del comal. Se come de pie.</p>
+        <p class="corner__ojo"><strong data-i18n="ojoT">Ojo:</strong> <span data-i18n="ojo">el puesto de empanadas de al lado abre en la tarde; nosotros, en la mañana.</span></p>
+        <p class="corner__links">
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Tacos%20del%20Carmen%2C%20Jes%C3%BAs%20Carranza%20110%2C%20Oaxaca" target="_blank" rel="noopener" data-i18n="howTo">Cómo llegar</a>
+          <a href="tel:+529513615244">951 361 5244</a>
+        </p>
+      </div>
+      <figure class="map">
+        <svg viewBox="0 0 400 362" role="img" aria-labelledby="map-t" data-map>
+          <title id="map-t" data-i18n="mapT">Esquema de la esquina Jesús Carranza y García Vigil, con el templo del Carmen Alto y el puesto</title>
+          <g class="map__streets">
+            <rect x="0" y="150" width="400" height="54"/>
+            <rect x="196" y="0" width="54" height="350"/>
+          </g>
+          <g class="map__blocks">
+            <path d="M16 16 H190 V144 H16 Z"/>
+            <path d="M256 16 H384 V144 H256 Z"/>
+            <path d="M16 210 H190 V340 H16 Z"/>
+            <path d="M256 210 H384 V340 H256 Z"/>
+          </g>
+          <g class="map__church">
+            <path d="M268 44 H372 V132 H268 Z"/>
+            <path d="M278 44 V30 H292 V44 M348 44 V30 H362 V44"/>
+            <path d="M311 132 V114 a9 9 0 0 1 18 0 V132"/>
+          </g>
+          <text class="map__lbl map__lbl--church" x="320" y="92" text-anchor="middle" data-i18n="mapChurch">Carmen Alto</text>
+          <text class="map__street" x="320" y="182" text-anchor="middle">Jesús Carranza</text>
+          <text class="map__street" x="223" y="275" text-anchor="middle" dominant-baseline="central" transform="rotate(-90 223 275)">García Vigil</text>
+          <path class="map__lead" d="M30 74 V152"/>
+          <circle cx="30" cy="160" r="5" class="map__other"/>
+          <text class="map__lbl map__lbl--other" x="24" y="42"><tspan data-i18n="mapOther1">Empanadas, n.º 102</tspan><tspan x="24" dy="18" data-i18n="mapOther2">por la tarde</tspan></text>
+          <g class="map__stand">
+            <circle cx="178" cy="162" r="13" class="map__rim"/>
+            <circle cx="178" cy="162" r="8.5" class="map__surface"/>
+          </g>
+          <text class="map__lbl map__lbl--us" x="178" y="114" text-anchor="end"><tspan data-i18n="mapUs1">Tacos del Carmen</tspan><tspan x="178" dy="20" class="map__sub" data-i18n="mapUs2">n.º 110 · mañanas</tspan></text>
+          <text class="map__note" x="384" y="358" text-anchor="end" data-i18n="mapNote">esquema, no a escala</text>
+        </svg>
+      </figure>
+
+      <div class="hours">
+        <h3 class="hours__t" data-i18n="hoursT">Horario</h3>
+        <p class="hours__big"><span>7:30</span><span class="hours__dash" aria-hidden="true">—</span><span>14:00</span></p>
+        <table class="hours__table">
+          <caption class="sr" data-i18n="hoursCap">Horario por día</caption>
+          <tbody data-hours></tbody>
+        </table>
+        <p class="hours__note" data-i18n="hoursNote">Cuando se acaba todo, cierran aunque no sean las 14:00. Para el chicharrón, llega temprano.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="dicen" id="dicen" aria-labelledby="dicen-t">
+    <div class="dicen__in">
+      <header class="dicen__head">
+        <h2 id="dicen-t" class="dicen__t" data-i18n="dicenT">Lo que dicen</h2>
+        <p class="dicen__score"><span class="dicen__num" data-i18n="score">4,5</span> <span data-i18n="scoreOf">de 5 en Google · 817 reseñas</span></p>
+      </header>
+      <ul class="plates" data-reviews></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <p class="foot__name">Tacos del Carmen</p>
+    <address class="foot__addr">
+      Jesús Carranza 110, esq. García Vigil<br>Centro, 68000 Oaxaca de Juárez, Oax.<br>
+      <a href="tel:+529513615244">+52 951 361 5244</a>
+    </address>
+    <ul class="foot__links">
+      <li><a href="https://www.facebook.com/tacosdelcarmen/" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://www.instagram.com/carmentacosdel/" target="_blank" rel="noopener">Instagram @carmentacosdel</a></li>
+    </ul>
+    <p class="foot__demo" data-i18n="footDemo">Propuesta no oficial hecha por Go Star. Fotos ilustrativas de Unsplash; no son del puesto.</p>
+  </div>
+</footer>
+
+<nav class="bar" aria-label="Acciones" data-i18n-aria="barAria">
+  <a href="#orden" class="bar__a"><span data-i18n="barOrder">Tu orden</span> <span data-bar-n>(0)</span></a>
+  <a href="https://wa.me/529513615244" class="bar__a" target="_blank" rel="noopener" data-bar-wa>WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Tacos%20del%20Carmen%2C%20Jes%C3%BAs%20Carranza%20110%2C%20Oaxaca" class="bar__a" target="_blank" rel="noopener" data-i18n="howTo">Cómo llegar</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
