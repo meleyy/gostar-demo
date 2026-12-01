@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLOX Burger — smash burgers, Guéliz, Marrakech</title>
+<meta name="description" content="FLOX Burger, smash burgers rue Ibn Toummert à Guéliz, Marrakech. Ouvert tous les jours de 11 h à 23 h, service continu. Commande sur WhatsApp.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#111214">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Antonio:wght@500;700&family=Instrument+Sans:wght@400;500;600;700&family=Ultra&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "FLOX Burger",
+  "servesCuisine": "Burgers",
+  "telephone": "+212650020248",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Rue Ibn Toummert, Guéliz",
+    "addressLocality": "Marrakech",
+    "postalCode": "40000",
+    "addressCountry": "MA"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 31.6366019, "longitude": -8.0083041 },
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+    "opens": "11:00", "closes": "23:00"
+  }],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.7", "reviewCount": "306" },
+  "sameAs": ["https://www.instagram.com/flox.burger/"],
+  "acceptsReservations": false
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="FLOX Burger — smash burgers, Guéliz, Marrakech">
+<meta property="og:description" content="FLOX Burger, smash burgers rue Ibn Toummert à Guéliz, Marrakech. Ouvert tous les jours de 11 h à 23 h, service continu. Commande sur WhatsApp.">
+<meta property="og:url" content="https://meleyy.github.io/gostar-demo/flox-burger-marrakech/">
+<meta property="og:image" content="https://meleyy.github.io/gostar-demo/flox-burger-marrakech/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<a class="skip" href="#plancha" data-i18n="skip">Aller à la carte</a>
+
+<div class="demo" id="demo" role="note">
+  <p data-i18n="demo">Proposition de site réalisée par Go Star pour FLOX Burger — aperçu non officiel</p>
+  <button type="button" class="demo__x" id="demoClose" aria-label="Fermer le bandeau" data-i18n-aria="demoClose">×</button>
+</div>
+
+<header class="top">
+  <a class="logo" href="#mur" aria-label="FLOX Burger, haut de page">
+    <svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+      <circle cx="32" cy="32" r="30.5" fill="#111214" stroke="#F4EEE6" stroke-width="1.6"/>
+      <text x="32" y="34" text-anchor="middle" font-family="Ultra, serif" font-size="15.5" fill="#F4EEE6" letter-spacing=".2">FLOX</text>
+      <text x="38" y="46" text-anchor="middle" font-family="Yellowtail, cursive" font-size="10.5" fill="#F4EEE6">Burger</text>
+    </svg>
+    <span class="logo__txt">FLOX <i>Burger</i></span>
+  </a>
+  <div class="top__right">
+    <div class="lang" role="group" aria-label="Langue">
+      <button type="button" data-lang="fr" aria-pressed="true">FR</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="bagbtn" href="#sac"><span data-i18n="myBag">Mon sac</span> <b class="js-count">0</b></a>
+  </div>
+</header>
+
+<main>
+<!-- 1. LE MUR -->
+<section class="mur" id="mur" aria-labelledby="neonTitle">
+  <div class="mur__wall" aria-hidden="true"></div>
+
+  <p class="vinyl" id="vinyl" aria-live="polite"><span class="js-state">OUVERT · SERVICE CONTINU JUSQU'À 23 H</span></p>
+
+  <h1 class="neon" id="neonTitle">
+    <span class="neon__flox">FLOX</span>
+    <span class="neon__burger">Burger</span>
+  </h1>
+
+  <div class="banquette">
+    <ul class="facts">
+      <li data-i18n="fact1">Smash burgers · Guéliz</li>
+      <li><span data-i18n="fact2">4,7 sur Google · 306 avis</span></li>
+      <li data-i18n="fact3">Service continu, 11 h – 23 h</li>
+    </ul>
+    <a class="banquette__cta" href="#plancha"><span data-i18n="order">Commander</span> <span aria-hidden="true">→</span></a>
+  </div>
+</section>
+
+<!-- 2. LA PLANCHA -->
+<section class="plancha" id="plancha" aria-labelledby="planchaTitle">
+  <div class="plancha__in">
+    <div class="plancha__menu">
+      <header class="sechead">
+        <h2 class="sechead__t" id="planchaTitle" data-i18n="planchaT">La plancha</h2>
+        <p class="sechead__p" data-i18n="planchaP">Choisissez, on smashe. Le sac part sur WhatsApp, l'équipe vous confirme le total et l'heure.</p>
+      </header>
+      <div id="menu"></div>
+      <p class="plancha__note" data-i18n="planchaNote">Carte relevée en ligne, susceptible d'évoluer. Les prix vous sont confirmés par message.</p>
+    </div>
+
+    <aside class="stage" id="stage" aria-label="Plancha">
+      <div class="stage__plate" aria-hidden="true">
+        <div class="stage__spat"><i></i></div>
+        <div class="stage__ball"></div>
+        <svg class="stage__patty" viewBox="0 0 120 34"><path d="M4 18c3-6 8-9 14-10 5-1 7-4 13-4 5 0 8 2 13 1 6-1 9-3 15-2s9 3 14 2c6-1 10-2 15 0 6 2 9 4 13 7 4 2 6 5 4 8-2 4-7 4-12 6-6 2-10 1-16 2s-10 3-16 2c-6-1-9-2-15-1s-10 2-16 1-9-3-14-4C5 25 2 22 4 18z"/></svg>
+      </div>
+      <div class="stage__meta">
+        <p class="stage__idle" data-i18n="idle">Touchez « Smasher » : la boule de viande passe sous la spatule, puis file dans le sac.</p>
+        <p class="stage__last"><span data-i18n="lastSmash">Sur la plancha</span> <b class="js-last">—</b></p>
+        <a class="stage__bag" href="#sac"><span data-i18n="inBag">Dans le sac</span> <b class="js-count">0</b> <span aria-hidden="true">→</span></a>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<!-- 3. LE SAC -->
+<section class="sac" id="sac" aria-labelledby="sacTitle">
+  <div class="sac__bag">
+    <div class="sac__alu" aria-hidden="true"></div>
+    <div class="sac__body">
+      <header class="sac__head">
+        <h2 class="sac__t" id="sacTitle" data-i18n="bagT">Le sac</h2>
+        <p class="sac__sub" data-i18n="bagSub">Alu + papier kraft, comme au comptoir.</p>
+      </header>
+
+      <div class="sac__cols">
+        <div class="sac__list">
+          <ul id="bagList" class="bag"></ul>
+          <p class="bag__empty" id="bagEmpty" data-i18n="bagEmpty">Le sac est vide. Passez par la plancha.</p>
+        </div>
+
+        <form class="sac__form" id="orderForm" novalidate>
+          <fieldset class="seg">
+            <legend data-i18n="mode">Comment ?</legend>
+            <label><input type="radio" name="mode" value="place"><span data-i18n="mPlace">Sur place</span></label>
+            <label><input type="radio" name="mode" value="emporter" checked><span data-i18n="mTake">À emporter</span></label>
+            <label><input type="radio" name="mode" value="livraison"><span data-i18n="mDeliv">Livraison</span></label>
+          </fieldset>
+
+          <div class="field field--addr" id="addrField" hidden>
+            <label for="addr" data-i18n="addr">Adresse de livraison</label>
+            <input id="addr" name="addr" autocomplete="street-address" placeholder="Rue, immeuble, repère…" data-i18n-ph="addrPh">
+            <p class="hint" data-i18n="glovoHint">FLOX est aussi disponible sur les applis de livraison de Marrakech.</p>
+          </div>
+
+          <div class="field">
+            <label for="name" data-i18n="name">Prénom</label>
+            <input id="name" name="name" autocomplete="given-name" required>
+          </div>
+
+          <div class="field">
+            <label for="slot" data-i18n="slot">Heure souhaitée</label>
+            <select id="slot" name="slot"></select>
+          </div>
+
+          <div class="field">
+            <label for="note"><span data-i18n="note">Note</span> <small data-i18n="optional">(facultatif)</small></label>
+            <input id="note" name="note" placeholder="Sans oignons, sauce à part…" data-i18n-ph="notePh">
+          </div>
+
+          <p class="form__err" id="formErr" role="alert"></p>
+          <button class="wa" type="submit"><span data-i18n="send">Envoyer la commande sur WhatsApp</span></button>
+          <p class="hint" id="sendHint" data-i18n="sendHint">Rien n'est payé en ligne. Le message s'ouvre dans WhatsApp, FLOX vous confirme le total.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4. LE PLATEAU -->
+<section class="plateau" aria-labelledby="plateauTitle">
+  <div class="plateau__in">
+    <figure class="tray">
+      <div class="tray__rim">
+        <img src="https://images.unsplash.com/photo-1607013251379-e6eecfffe234?w=1200&q=80&auto=format&fit=crop" alt="Double smash burger au cheddar et pickles, bun brioché" data-i18n-alt="trayAlt" loading="lazy" width="1200" height="800">
+      </div>
+      <figcaption data-i18n="trayCap">Photo d'illustration</figcaption>
+    </figure>
+    <div class="plateau__txt">
+      <h2 class="kicker" id="plateauTitle" data-i18n="plateauT">Ce qui arrive sur le plateau</h2>
+      <ol class="truths">
+        <li data-i18n="t1">Les steaks sont smashés sur la plancha, en cuisine ouverte, sous vos yeux.</li>
+        <li data-i18n="t2">Bun brioché, sauce FLOX maison, frites maison.</li>
+        <li data-i18n="t3">Aux fourneaux, un cuisinier formé à l'école Ferrandi, à Paris.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- 5. AVIS -->
+<section class="avis" aria-labelledby="avisTitle">
+  <header class="avis__head">
+    <h2 class="kicker kicker--dark" id="avisTitle" data-i18n="avisT">Ce qu'ils en disent</h2>
+    <p class="avis__score"><b>4,7</b> <span data-i18n="avisScore">sur Google, 306 avis</span></p>
+  </header>
+  <ul class="tags" id="tags"></ul>
+</section>
+
+<!-- 6. VENIR -->
+<section class="venir" id="venir" aria-labelledby="venirTitle">
+  <div class="venir__in">
+    <div class="venir__map">
+      <svg viewBox="0 0 520 360" role="img" aria-labelledby="mapT">
+        <title id="mapT">Plan schématique : FLOX Burger, rue Ibn Toummert, Guéliz</title>
+        <g fill="none" stroke="#4A3A5C" stroke-width="1">
+          <path d="M20 80H500M20 290H500M90 20V340M420 20V340"/>
+        </g>
+        <path d="M140 210 C230 205 300 215 470 230" stroke="#B040FF" stroke-width="4" fill="none" stroke-linecap="round" class="map__street"/>
+        <text x="300" y="250" fill="#E6D3F5" font-size="14" font-family="Instrument Sans, sans-serif" font-weight="600">Rue Ibn Toummert</text>
+        <circle cx="262" cy="211" r="18" fill="#B040FF" opacity=".25"/>
+        <circle cx="262" cy="211" r="8" fill="#F3DBFF" stroke="#B040FF" stroke-width="3"/>
+        <text x="262" y="182" text-anchor="middle" fill="#F3DBFF" font-size="18" font-family="Ultra, serif">FLOX</text>
+        <text x="20" y="352" fill="#9C8FAA" font-size="11" font-family="Instrument Sans, sans-serif" data-i18n="mapNote">Plan schématique, non à l'échelle</text>
+      </svg>
+    </div>
+    <div class="venir__info">
+      <h2 class="kicker kicker--yellow" id="venirTitle" data-i18n="venirT">Venir</h2>
+      <p class="addr">Rue Ibn Toummert<br>Guéliz, Marrakech</p>
+      <table class="hours" aria-label="Horaires" data-i18n-aria="hoursAria"><tbody id="hours"></tbody></table>
+      <ul class="links">
+        <li><a href="tel:+212650020248">+212 6 50 02 02 48</a></li>
+        <li><a class="js-wa-plain" href="https://wa.me/212650020248" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/flox.burger/" target="_blank" rel="noopener">Instagram @flox.burger</a></li>
+        <li><a class="js-maps" href="https://www.google.com/maps/search/?api=1&amp;query=FLOX%20BURGER%2C%20Rue%20Ibn%20Toummert%2C%20Gu%C3%A9liz%2C%20Marrakech" target="_blank" rel="noopener" data-i18n="route">Itinéraire dans Maps</a></li>
+      </ul>
+      <p class="traiteur"><span data-i18n="traiteur">Traiteur et événements :</span> <a href="https://www.instagram.com/flox.event.ma/" target="_blank" rel="noopener">@flox.event.ma</a></p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <p><span>FLOX Burger · Rue Ibn Toummert, Guéliz, Marrakech</span> <span class="foot__demo" data-i18n="footDemo">Maquette non officielle réalisée par Go Star. Photo : Unsplash.</span></p>
+</footer>
+
+<nav class="mbar" aria-label="Actions rapides" data-i18n-aria="mbarAria">
+  <a href="#sac"><span data-i18n="myBag">Mon sac</span> <b class="js-count">0</b></a>
+  <a class="js-wa-plain" href="https://wa.me/212650020248" target="_blank" rel="noopener">WhatsApp</a>
+  <a class="js-maps" href="https://www.google.com/maps/search/?api=1&amp;query=FLOX%20BURGER%2C%20Rue%20Ibn%20Toummert%2C%20Gu%C3%A9liz%2C%20Marrakech" target="_blank" rel="noopener" data-i18n="routeShort">Itinéraire</a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
