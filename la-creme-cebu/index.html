@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en" data-light="day">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Crème — Premium Dessert · Cake Master · Cebu Business Park, open 24 hours</title>
+<meta name="description" content="La Crème, Korean-style café and patisserie at Holiday Inn Cebu City, Cebu Business Park. Cream puffs, egg scones, cheesecakes, tiramisu. Open 24 hours. Order for pickup on Viber.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#EDEAE4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;1,6..96,400;1,6..96,500&family=Caveat:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "La Crème — Premium Dessert Cake Master",
+  "alternateName": ["La Creme Cebu", "La Crème Café"],
+  "description": "Korean-style café and patisserie, family recipes, pastries baked every day. Open 24 hours.",
+  "telephone": "+63 924 524 6491",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Holiday Inn Cebu City, ground floor, Samar Loop corner Panay Road, Cebu Business Park",
+    "addressLocality": "Cebu City",
+    "addressRegion": "Cebu",
+    "postalCode": "6000",
+    "addressCountry": "PH"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 10.3167939, "longitude": 123.9092374 },
+  "openingHours": "Mo-Su 00:00-23:59",
+  "servesCuisine": ["Pastries", "Cakes", "Coffee"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.4, "reviewCount": 209, "bestRating": 5 },
+  "sameAs": ["https://www.instagram.com/lacreme_cebu/", "https://www.facebook.com/LaCremeCebu/"]
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="La Crème — Premium Dessert · Cake Master · Cebu Business Park, open 24 hours">
+<meta property="og:description" content="La Crème, Korean-style café and patisserie at Holiday Inn Cebu City, Cebu Business Park. Cream puffs, egg scones, cheesecakes, tiramisu. Open 24 hours. Order for pickup on Viber.">
+<meta property="og:url" content="https://meleyy.github.io/gostar-demo/la-creme-cebu/">
+<meta property="og:image" content="https://meleyy.github.io/gostar-demo/la-creme-cebu/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<div class="demo" id="demo" role="note">
+  <p>Website proposal by <strong>Go Star</strong> for La Crème — unofficial preview</p>
+  <button type="button" class="demo__x" id="demoClose" aria-label="Close this notice">
+    <svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M1 1l10 10M11 1L1 11" stroke="currentColor" stroke-width="1.6"/></svg>
+  </button>
+</div>
+
+<a class="myplate" href="#order" id="myPlateTop">My plate <span class="myplate__n" data-count>(0)</span></a>
+
+<main>
+  <!-- ============ THE COUNTER, SEEN FROM ABOVE ============ -->
+  <section class="counter" id="counter" aria-label="La Crème — the pastry board">
+    <div class="counter__top">
+      <svg class="veins" id="veins" aria-hidden="true"></svg>
+      <svg class="hydrangea" id="hydrangea" viewBox="0 0 400 360" aria-hidden="true"></svg>
+
+      <div class="intro">
+        <p class="intro__line">Korean family recipes, baked every day. <br>Inside Holiday Inn Cebu City, open all night.</p>
+        <p class="intro__meta"><a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Creme%20Premium%20Dessert%20Cake%20Master%20Holiday%20Inn%20Cebu%20City" target="_blank" rel="noopener">4.4 on Google · 209 reviews</a><span aria-hidden="true"> · </span><br class="m-only">Holiday Inn, Cebu Business Park</p>
+        <p class="intro__hint">Tap a pastry to put it on your plate</p>
+      </div>
+
+      <div class="board" id="board">
+        <svg class="board__wood" id="slice" viewBox="0 0 1000 1000" role="img" aria-label="A dark wood log slice with bark, used as the pastry board"></svg>
+        <svg class="board__strings" id="strings" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="board__items" id="boardItems"></div>
+        <div class="opentag" id="openTag" aria-live="polite">
+          <span class="opentag__pin" aria-hidden="true"></span>
+          <strong id="openTitle">Open now — all night.</strong>
+          <span id="openClock">It's —:— in Cebu.</span>
+        </div>
+      </div>
+
+      <div class="plate-slot plate-slot--hero" id="plateSlotHero"></div>
+
+      <div class="latte" aria-hidden="true">
+        <span class="cut cut--circle"><img src="https://images.unsplash.com/photo-1587302186428-d3753405ffed?w=900&amp;q=72&amp;auto=format" alt="" style="--fx:.509;--fy:.493;--fr:.207;--ar:1"></span>
+      </div>
+    </div>
+
+    <div class="counter__face">
+      <div class="plaque">
+        <i class="screw" aria-hidden="true"></i><i class="screw" aria-hidden="true"></i><i class="screw" aria-hidden="true"></i><i class="screw" aria-hidden="true"></i>
+        <h1 class="plaque__name">La Crème</h1>
+        <p class="plaque__sub">Premium Dessert · Cake Master</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ YOUR PLATE / ORDER ============ -->
+  <section class="order stone" id="order" aria-labelledby="orderTitle">
+    <div class="plate-slot plate-slot--order" id="plateSlotOrder"></div>
+    <div class="order__wrap">
+      <header class="sec-head">
+        <h2 id="orderTitle" class="sec-title">Your plate, <em>for pickup</em></h2>
+        <p class="sec-sub">Pick up any hour, today or tomorrow. The counter confirms availability and the total on Viber.</p>
+      </header>
+
+      <div class="order__grid">
+        <form class="order__form" id="orderForm" novalidate>
+          <ul class="lines" id="lines" aria-live="polite"></ul>
+          <p class="lines__empty" id="linesEmpty">Your plate is empty. Tap a pastry on the board, or add one from the menu below.</p>
+
+          <div class="field">
+            <label for="fName">First name</label>
+            <input id="fName" name="name" autocomplete="given-name" placeholder="So we can call it out" maxlength="40">
+          </div>
+          <fieldset class="field">
+            <legend>Pickup <span class="muted">— Cebu time, any hour</span></legend>
+            <div class="seg" role="radiogroup" aria-label="Pickup day">
+              <label><input type="radio" name="day" value="today" checked><span>Today</span></label>
+              <label><input type="radio" name="day" value="tomorrow"><span>Tomorrow</span></label>
+            </div>
+            <label class="sr" for="fTime">Pickup time</label>
+            <select id="fTime" name="time"></select>
+          </fieldset>
+          <div class="field">
+            <label for="fNote">Note <span class="muted">(optional)</span></label>
+            <textarea id="fNote" name="note" rows="2" maxlength="240" placeholder="Iced or hot, a candle, a box for a gift…"></textarea>
+          </div>
+        </form>
+
+        <div class="ticket" aria-labelledby="ticketTitle">
+          <p class="ticket__title" id="ticketTitle">Your message</p>
+          <pre class="ticket__msg" id="preview"></pre>
+          <a class="btn-send" id="sendViber" href="viber://chat?number=%2B639245246491">Send my order on Viber</a>
+          <p class="ticket__status" id="copyStatus" role="status"></p>
+          <p class="ticket__alt">
+            <a id="sendMessenger" href="https://m.me/LaCremeCebu" target="_blank" rel="noopener">or Messenger</a>
+            <a id="sendSms" href="sms:+639245246491">or text</a>
+            <a href="tel:+639245246491">or call 0924 524 6491</a>
+          </p>
+          <p class="ticket__fine">No prices here on purpose: the counter replies with today's total.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ THE BOARD, ALL OF IT ============ -->
+  <section class="menu stone" id="menu" aria-labelledby="menuTitle">
+    <header class="sec-head">
+      <h2 id="menuTitle" class="sec-title">The board, <em>all of it</em></h2>
+      <p class="sec-sub">What's usually on the counter. It changes with the day's baking — ask what's out.</p>
+    </header>
+
+    <div class="menu__table">
+      <div class="group group--cakes">
+        <h3 class="group__title">Cakes &amp; cheesecakes</h3>
+        <ul class="tags">
+          <li class="ktag" data-id="strawberry"><span class="ktag__name">Signature strawberry cake</span><span class="ktag__desc">The house signature, by the slice.</span><button type="button" class="ktag__add" data-add="strawberry">Add to plate</button></li>
+          <li class="ktag" data-id="cheesecake"><span class="ktag__name">Blueberry cheesecake</span><span class="ktag__desc">The one the reviews keep naming.</span><button type="button" class="ktag__add" data-add="cheesecake">Add to plate</button></li>
+          <li class="ktag" data-id="basque"><span class="ktag__name">Basque cheesecake</span><span class="ktag__desc">Burnt top, soft centre.</span><button type="button" class="ktag__add" data-add="basque">Add to plate</button></li>
+          <li class="ktag" data-id="tiramisu"><span class="ktag__name">Tiramisu</span><span class="ktag__desc">By the slice, or as a Tiramisu Box.</span><button type="button" class="ktag__add" data-add="tiramisu">Add to plate</button></li>
+        </ul>
+      </div>
+      <div class="group group--pastries">
+        <h3 class="group__title">Pastries</h3>
+        <ul class="tags">
+          <li class="ktag" data-id="puffs"><span class="ktag__name">Cream puffs</span><span class="ktag__desc">Choux and cream, plain or with berries.</span><button type="button" class="ktag__add" data-add="puffs">Add to plate</button></li>
+          <li class="ktag" data-id="eggscone"><span class="ktag__name">Egg scone</span><span class="ktag__desc">The regulars' favourite.</span><button type="button" class="ktag__add" data-add="eggscone">Add to plate</button></li>
+          <li class="ktag" data-id="strawscone"><span class="ktag__name">Strawberry scone</span><span class="ktag__desc">With strawberries baked in.</span><button type="button" class="ktag__add" data-add="strawscone">Add to plate</button></li>
+          <li class="ktag" data-id="financier"><span class="ktag__name">Almond financier</span><span class="ktag__desc">Small almond cake.</span><button type="button" class="ktag__add" data-add="financier">Add to plate</button></li>
+          <li class="ktag" data-id="croissant"><span class="ktag__name">Croissants</span><span class="ktag__desc">Plain, and chocolate-glazed.</span><button type="button" class="ktag__add" data-add="croissant">Add to plate</button></li>
+          <li class="ktag" data-id="cinnamon"><span class="ktag__name">Cinnamon rolls</span><span class="ktag__desc">Glazed.</span><button type="button" class="ktag__add" data-add="cinnamon">Add to plate</button></li>
+        </ul>
+      </div>
+      <div class="group group--cookies">
+        <h3 class="group__title">Cookies</h3>
+        <ul class="tags">
+          <li class="ktag" data-id="cookie"><span class="ktag__name">Macadamia almond cookie</span><span class="ktag__desc">Macadamia and almond.</span><button type="button" class="ktag__add" data-add="cookie">Add to plate</button></li>
+          <li class="ktag" data-id="nycookie"><span class="ktag__name">New York-style cookies</span><span class="ktag__desc">The big ones.</span><button type="button" class="ktag__add" data-add="nycookie">Add to plate</button></li>
+        </ul>
+      </div>
+
+      <div class="drinks">
+        <p class="drinks__head">La Creme's Menu</p>
+        <h3 class="drinks__title">Coffee &amp; drinks</h3>
+        <ul class="drinks__list">
+          <li><span>Spanish latte</span><em>hot or iced</em><button type="button" data-add="spanish" aria-label="Add Spanish latte to plate">+</button></li>
+          <li><span>Americano</span><em>hot or iced</em><button type="button" data-add="americano" aria-label="Add Americano to plate">+</button></li>
+          <li><span>Sea salt latte</span><em></em><button type="button" data-add="seasalt" aria-label="Add Sea salt latte to plate">+</button></li>
+          <li><span>Matcha latte</span><em></em><button type="button" data-add="matcha" aria-label="Add Matcha latte to plate">+</button></li>
+          <li><span>Cappuccino</span><em></em><button type="button" data-add="cappuccino" aria-label="Add Cappuccino to plate">+</button></li>
+          <li><span>Yogurt frappe</span><em>the famous one</em><button type="button" data-add="frappe" aria-label="Add Yogurt frappe to plate">+</button></li>
+          <li><span>Teas</span><em></em><button type="button" data-add="tea" aria-label="Add a tea to plate">+</button></li>
+        </ul>
+        <p class="drinks__foot">From the kitchen too: Signature Pomodoro pasta, a cream pasta and sandwiches.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ AT 3 AM ============ -->
+  <section class="night" id="night" aria-labelledby="nightTitle">
+    <header class="sec-head">
+      <h2 id="nightTitle" class="sec-title">At <em>3 am</em></h2>
+      <p class="sec-sub">Baked every day by the family. Open every hour.</p>
+    </header>
+
+    <div class="ruler" id="ruler" aria-label="Opening hours: all 24 hours">
+      <div class="ruler__line"></div>
+      <div class="ruler__ticks" id="rulerTicks" aria-hidden="true"></div>
+      <div class="ruler__now" id="rulerNow"><span id="rulerNowLabel">Now</span></div>
+    </div>
+
+    <ol class="moments">
+      <li class="moment" style="--at:20">
+        <p class="moment__time">Evening into night</p>
+        <h3 class="moment__title">Study or work session</h3>
+        <p class="moment__take"><span class="hand">Blueberry cheesecake</span> + a matcha latte</p>
+        <button type="button" class="moment__add" data-add-set="cheesecake,matcha">Put both on my plate</button>
+      </li>
+      <li class="moment" style="--at:23.5">
+        <p class="moment__time">Around midnight</p>
+        <h3 class="moment__title">Late-night cravings</h3>
+        <p class="moment__take"><span class="hand">Cream puffs</span> + an iced Spanish latte</p>
+        <button type="button" class="moment__add" data-add-set="puffs,spanish">Put both on my plate</button>
+      </li>
+      <li class="moment" style="--at:3">
+        <p class="moment__time">2 to 4 am</p>
+        <h3 class="moment__title">Night-shift break</h3>
+        <p class="moment__take"><span class="hand">Egg scone</span> + a hot Americano</p>
+        <button type="button" class="moment__add" data-add-set="eggscone,americano">Put both on my plate</button>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============ FAMILY RECIPES ============ -->
+  <section class="family stone" id="family" aria-labelledby="familyTitle">
+    <figure class="family__photo">
+      <img src="https://images.unsplash.com/photo-1580913408395-1518ca89cb0f?w=1100&amp;q=72&amp;auto=format&amp;fit=crop" alt="Hands rolling out pastry dough with a wooden rolling pin on a floured table" loading="lazy" width="1100" height="1375">
+      <figcaption>Illustrative image</figcaption>
+    </figure>
+    <div class="family__text">
+      <h2 id="familyTitle" class="sec-title">Family <em>recipes</em></h2>
+      <p>La Crème is a family affair. The recipes come from home, in South Korea, and the pastries are made fresh every day.</p>
+      <p>They opened in July 2025 on the ground floor of Holiday Inn Cebu City, open 24 hours a day. The pastries are set out on dark wood, each with its kraft tag.</p>
+    </div>
+  </section>
+
+  <!-- ============ NOTES ON THE COUNTER ============ -->
+  <section class="notes stone" id="notes" aria-labelledby="notesTitle">
+    <header class="sec-head">
+      <h2 id="notesTitle" class="sec-title">Notes left <em>on the counter</em></h2>
+      <p class="sec-sub"><a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Creme%20Premium%20Dessert%20Cake%20Master%20Holiday%20Inn%20Cebu%20City" target="_blank" rel="noopener">4.4 on Google, from 209 reviews</a></p>
+    </header>
+    <div class="notes__spread">
+      <blockquote class="note note--napkin">
+        <p>“… every piece looks like it belongs in a patisserie window. The flavors are rich and well-balanced, never overly sweet, and you can genuinely taste the quality of ingredients they use.”</p>
+        <footer>Kingronrobin</footer>
+      </blockquote>
+      <blockquote class="note note--receipt">
+        <p class="note__rcpt" aria-hidden="true">LA CREME · TABLE NOTE</p>
+        <p>“One of the best blue berry cheesecake I've had! … the ambiance was very nice and it's very well lit. … would definitely recommend getting their cheesecakes!”</p>
+        <footer>Rainielle Anne Borican</footer>
+      </blockquote>
+      <blockquote class="note note--card">
+        <p>“Their cakes and pastries are delicious, the staff are friendly, and the service is excellent. Plus, they're open 24/7, making it a perfect spot for sweet cravings anytime.”</p>
+        <footer>Herwin Acop</footer>
+      </blockquote>
+      <blockquote class="note note--slip">
+        <p>“Beautiful place, delicious pastries, and a cozy atmosphere. Definitely worth coming back!”</p>
+        <footer>Jaykhens Tapales</footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- ============ FIND US ============ -->
+  <section class="find stone" id="find" aria-labelledby="findTitle">
+    <div class="find__map">
+      <svg viewBox="0 0 560 420" role="img" aria-labelledby="mapT">
+        <title id="mapT">Sketch map: La Crème on the ground floor of Holiday Inn Cebu City, Samar Loop corner Panay Road, Cebu Business Park. Not to scale.</title>
+        <g class="map-block"><path d="M30 40 H296 V206 C 220 212, 120 220, 30 226 Z"/><path d="M344 40 H530 V150 C 470 170, 410 190, 344 200 Z"/><path d="M30 274 C 130 266, 220 258, 296 252 V390 H30 Z"/><path d="M344 248 C 420 232, 480 214, 530 196 V390 H344 Z"/></g>
+        <g class="map-road"><path d="M0 250 C 120 244, 230 234, 320 226 S 480 196, 560 166"/><path d="M320 0 V420"/></g>
+        <g class="map-hotel"><path d="M176 96 H296 V208 H176 Z"/></g>
+        <path class="map-cafe" d="M236 184 H296 V208 H236 Z"/>
+        <circle class="map-pin" cx="266" cy="196" r="7"/>
+        <text class="map-lbl map-lbl--road" x="22" y="254" transform="rotate(-3 22 254)">Samar Loop</text>
+        <text class="map-lbl map-lbl--road" x="332" y="410" transform="rotate(-90 332 410)">Panay Road</text>
+        <text class="map-lbl" x="186" y="122">Holiday Inn</text>
+        <text class="map-lbl" x="186" y="138">Cebu City</text>
+        <text class="map-lbl map-lbl--cafe" x="128" y="202">La Crème</text>
+        <path d="M206 196 H226" stroke="#2E2119" stroke-width="1"/>
+        <text class="map-lbl map-lbl--soft" x="360" y="80">Cebu Business Park</text>
+        <text class="map-lbl map-lbl--soft" x="372" y="330">to Ayala Center Cebu</text>
+        <path d="M372 344 h70 m-7 -5 l7 5 l-7 5" stroke="#6b5a49" fill="none" stroke-width="1.2"/>
+        <text class="map-lbl map-lbl--tiny" x="40" y="380">Sketch, not to scale</text>
+      </svg>
+    </div>
+    <div class="find__text">
+      <h2 id="findTitle" class="sec-title">Find <em>us</em></h2>
+      <p class="find__addr">Ground floor, Holiday Inn Cebu City<br>Samar Loop corner Panay Road<br>Cebu Business Park, Cebu City 6000</p>
+      <p class="find__hours"><strong>Open 24 hours, every day.</strong></p>
+      <ul class="find__actions">
+        <li><a class="act act--main" href="viber://chat?number=%2B639245246491">Viber</a></li>
+        <li><a class="act" href="https://m.me/LaCremeCebu" target="_blank" rel="noopener">Messenger</a></li>
+        <li><a class="act" href="tel:+639245246491">Call</a></li>
+        <li><a class="act" href="https://www.google.com/maps/search/?api=1&amp;query=La%20Creme%20Premium%20Dessert%20Cake%20Master%2C%20Holiday%20Inn%20Cebu%20City%2C%20Samar%20Loop%2C%20Cebu%20Business%20Park" target="_blank" rel="noopener">Directions</a></li>
+      </ul>
+      <p class="find__new">New: a second café at Mandani Bay, Mandaue — 6 am to 10 pm.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot stone">
+  <p>La Crème · Holiday Inn Cebu City, Cebu Business Park · <a href="https://www.instagram.com/lacreme_cebu/" target="_blank" rel="noopener">Instagram</a> · <a href="https://www.facebook.com/LaCremeCebu/" target="_blank" rel="noopener">Facebook</a></p>
+  <p class="foot__demo">Unofficial preview made by Go Star. Photos: Unsplash, illustrative.</p>
+</footer>
+
+<nav class="mbar" aria-label="Quick actions">
+  <a href="#order" class="mbar__plate">My plate <span data-count>(0)</span></a>
+  <a href="viber://chat?number=%2B639245246491">Viber</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=La%20Creme%20Premium%20Dessert%20Cake%20Master%2C%20Holiday%20Inn%20Cebu%20City%2C%20Samar%20Loop%2C%20Cebu%20Business%20Park" target="_blank" rel="noopener">Directions</a>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
