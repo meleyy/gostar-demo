@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>El Pandequeso · Panadería en el Centro de Cartagena</title>
+<meta name="description" content="Panadería de barrio en el Centro Histórico de Cartagena, Cl. 34 #5-58. Pan hecho aquí mismo: palitos de queso, pan con bocadillo, panes de queso y pan dulce. Todos los días desde las 8:00 a. m.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#3E2C20">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Libre+Franklin:wght@400;500;600;700;800&family=Martian+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Bakery",
+  "name": "El Pandequeso",
+  "telephone": "+57 300 5051065",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Cl. 34 #5-58, El Centro",
+    "addressLocality": "Cartagena de Indias",
+    "addressRegion": "Bolívar",
+    "addressCountry": "CO"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 10.423397, "longitude": -75.54982 },
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Friday","Saturday","Sunday"], "opens": "08:00", "closes": "20:30" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Thursday"], "opens": "08:00", "closes": "20:00" }
+  ],
+  "paymentAccepted": "Cash",
+  "servesCuisine": ["Panadería"],
+  "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.6, "reviewCount": 209, "bestRating": 5 }
+}
+</script>
+<meta property="og:type" content="website">
+<meta property="og:title" content="El Pandequeso · Panadería en el Centro de Cartagena">
+<meta property="og:description" content="Panadería de barrio en el Centro Histórico de Cartagena, Cl. 34 #5-58. Pan hecho aquí mismo: palitos de queso, pan con bocadillo, panes de queso y pan dulce. Todos los días desde las 8:00 a. m.">
+<meta property="og:url" content="https://meleyy.github.io/gostar-demo/el-pandequeso-cartagena/">
+<meta property="og:image" content="https://meleyy.github.io/gostar-demo/el-pandequeso-cartagena/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<!-- Sprite : pains, traces, filtres de croûte -->
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <filter id="f-crust" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" seed="5" result="t"/>
+      <feColorMatrix in="t" values="0 0 0 0 .42  0 0 0 0 .22  0 0 0 0 .07  2.4 0 0 0 -1.22" result="d"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="1" seed="12" result="t2"/>
+      <feColorMatrix in="t2" values="0 0 0 0 .40  0 0 0 0 .20  0 0 0 0 .06  4 0 0 0 -2.75" result="pr"/>
+      <feMerge result="m"><feMergeNode in="SourceGraphic"/><feMergeNode in="d"/><feMergeNode in="pr"/></feMerge>
+      <feComposite in="m" in2="SourceGraphic" operator="in"/>
+    </filter>
+    <clipPath id="c-tray"><path d="M37 40H963L983 586H17Z"/></clipPath>
+    <filter id="f-metal" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".004 .9" numOctaves="2" seed="3" result="t"/>
+      <feColorMatrix in="t" values="0 0 0 0 .45  0 0 0 0 .47  0 0 0 0 .49  1.6 0 0 0 -.62" result="g"/>
+      <feMerge result="m"><feMergeNode in="SourceGraphic"/><feMergeNode in="g"/></feMerge>
+      <feComposite in="m" in2="SourceGraphic" operator="in"/>
+    </filter>
+
+    <mask id="m-ring" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="80">
+      <rect width="120" height="80" fill="#fff"/>
+      <ellipse cx="60" cy="34.4" rx="18.2" ry="7" fill="#000"/>
+    </mask>
+
+    <!-- Anneau au fromage (vue 3/4) -->
+    <symbol id="b-ring" viewBox="0 0 120 80">
+      <ellipse class="sh" cx="63" cy="55" rx="55" ry="19" fill="#3a2a1c" opacity=".26"/>
+      <g mask="url(#m-ring)">
+        <g filter="url(#f-crust)">
+          <ellipse cx="60" cy="49" rx="52.5" ry="25.5" fill="#6A3914"/>
+          <ellipse cx="60" cy="45.5" rx="53" ry="26" fill="#9C5D27"/>
+          <path d="M7.4 40c2 15 24 25.5 52.6 25.5S110.6 55 112.6 40c-4 10.5-24 18-52.6 18S11.4 50.5 7.4 40z" fill="#A96B2F"/>
+          <ellipse cx="60" cy="35" rx="52.5" ry="24.6" fill="#B47432"/>
+          <path fill-rule="evenodd" d="M60 13.6c23 0 41.5 9 41.5 20.6S83 55 60 55 18.5 46 18.5 34.2 37 13.6 60 13.6zm0 8.4c-15.6 0-28 5.6-28 12.4S44.4 47 60 47s28-5.6 28-12.6S75.6 22 60 22z" fill="#CC8E45"/>
+          <path d="M22 29c4-8 19-14.4 38-14.4 18 0 32.6 5.6 37.6 13-7-4.6-21-8-37.6-8-17 0-30.4 4-38 9.4z" fill="#E3AE62"/>
+          <g data-blobs="ringband" data-seed="11" data-cx="60" data-cy="34" data-ax="25" data-ay="12" data-bx="44" data-by="20.5"></g>
+          <path d="M29 23.4c8-4.6 19-6.8 31-6.8s23 2.2 31 6.8" fill="none" stroke="#F6D899" stroke-width="2.2" stroke-linecap="round" opacity=".85"/>
+          <path d="M22 44.5c9 6.4 22 9.6 38 9.6s29-3.2 38-9.6" fill="none" stroke="#E0A85C" stroke-width="1.6" stroke-linecap="round" opacity=".8"/>
+        </g>
+        <ellipse cx="60" cy="30.8" rx="20.6" ry="10" fill="#6A3A14"/>
+        <ellipse cx="60" cy="29.4" rx="18.4" ry="7.4" fill="#3F1F08"/>
+        <path d="M41.6 33.6c4.4 4.8 10.8 7 18.4 7s14-2.2 18.4-7" fill="none" stroke="#8C4E1C" stroke-width="3" stroke-linecap="round"/>
+        <path d="M41.8 34.6c4.4 4.6 10.6 6.6 18.2 6.6s13.8-2 18.2-6.6" fill="none" stroke="#D9A055" stroke-width="1.3" stroke-linecap="round"/>
+      </g>
+    </symbol>
+
+    <!-- Palito de queso, pointe vers nous -->
+    <symbol id="b-stick" viewBox="0 0 44 120">
+      <path class="sh" d="M22 16 Q31 6 38 18 L37 108 Q24 122 12 108 Z" fill="#3a2a1c" opacity=".24"/>
+      <g filter="url(#f-crust)">
+        <path d="M14 13 Q23 1 32 13 L34 102 Q22 120 8 102 Z" fill="#7A431A"/>
+        <path d="M14 12 Q22.5 2 30.6 12 L31.4 100 Q21 114 9.6 100 Z" fill="#AE6E2E"/>
+        <path d="M14.6 12 Q22 3.6 29 12.4 L28.6 98 Q20 108 11.4 98 Z" fill="#C98B3E"/>
+        <path d="M15.6 14.5 Q18.4 9 21.6 12 L15.6 95 Q12.6 96 12.8 92 Z" fill="#E4B163"/>
+        <path d="M9.6 96c3 6 8 9 11.6 9s9-3 10.2-8c-3 4-6.6 6-10.4 6S12 101 9.6 96z" fill="#D9A65E"/>
+        <g data-blobs="band" data-seed="7" data-x1="22.2" data-y1="12" data-x2="20.4" data-y2="99" data-w1="5" data-w2="8.5" data-spots="9"></g>
+      </g>
+    </symbol>
+
+    <!-- Pan con bocadillo, fente rouge -->
+    <symbol id="b-boca" viewBox="0 0 120 80">
+      <ellipse class="sh" cx="63" cy="66" rx="55" ry="10" fill="#3a2a1c" opacity=".26"/>
+      <g filter="url(#f-crust)">
+        <path d="M6 54C6 31 30 17 60 17s54 14 54 37c0 12-24 16-54 16S6 66 6 54z" fill="#7A431A"/>
+        <path d="M8 50C8 29 31 18 60 18s52 11 52 32c0 10-24 13-52 13S8 60 8 50z" fill="#AE6E2E"/>
+        <path d="M8.4 52c3 7 24 11 51.6 11s48.6-4 51.6-11c-3 4.6-23 7.6-51.6 7.6S11.4 56.6 8.4 52z" fill="#C98F4A"/>
+        <path d="M12 44C14 27 35 20 60 20s46 7 48 24c-6 8-24 11-48 11s-42-3-48-11z" fill="#C98B3E"/>
+        <path d="M18 34c7-9 22-12.6 42-12.6 15 0 28 2.4 35 7.6-14-3-32-3.6-46-1.4-12 1.8-22 4-31 6.4z" fill="#DDA557"/>
+        <path d="M28 26c7-2.6 17-4 26-4-8 1.4-17 3-26 4z" fill="#EFC983"/>
+      </g>
+      <path d="M24 42.6c14-5.4 42-8.4 72-8.2" fill="none" stroke="#6A3A14" stroke-width="3.2" stroke-linecap="round" opacity=".55"/>
+      <g data-blobs="ooze" data-seed="19" data-x1="25" data-y1="43.6" data-x2="95" data-y2="35.6" data-w1="6" data-w2="7"></g>
+      <path d="M24.6 41.4c14-5.2 42-8.2 71-8.2" fill="none" stroke="#E9C385" stroke-width="1.2" stroke-linecap="round" opacity=".9"/>
+    </symbol>
+
+    <!-- Pain doré brillant -->
+    <symbol id="b-bun" viewBox="0 0 100 80">
+      <ellipse class="sh" cx="53" cy="66" rx="46" ry="10" fill="#3a2a1c" opacity=".26"/>
+      <g filter="url(#f-crust)">
+        <path d="M6 56C5 36 18 20 38 17.5c6-.8 10 1.2 15 .4C74 15 93 31 94 53c.3 11-19 16-44 16S6 67 6 56z" fill="#6E3A12"/>
+        <path d="M7 52C6 34 19 21 38 18.6c6-.7 10 1.2 15 .4C73 16.5 91 30 92.6 50c.4 9-19 13-42.6 13S7 61 7 52z" fill="#9E571C"/>
+        <path d="M6.6 54c3 6.4 20 10 43.4 10s40.4-3.6 43.4-10c-3 3.6-19 6.6-43.4 6.6S9.6 57.6 6.6 54z" fill="#B07438"/>
+        <path d="M11 44C11 29 25 21 40 20c6-.4 9 1.4 13 .8 17-2 33 8 35 22-6 9-21 12.6-38 12.6S17 52 11 44z" fill="#BC772A"/>
+        <path d="M17 35c4-9 14-13.5 26-14 5-.2 8 1.2 12 .8 12-1 23 4 28 11-10-4-19-5-29-4.6-14 .4-27 2.8-37 6.8z" fill="#D2903D"/>
+        <ellipse cx="33" cy="29" rx="9" ry="3.2" fill="#DEA24F" transform="rotate(-18 33 29)"/>
+        <path d="M43 22.6c2-3.4 6.6-4.4 9.6-2.2 1.2 2.2-.8 4.6-4.4 5-3.2.4-6.2-.8-5.2-2.8z" fill="#EDC57E"/>
+        <path d="M45 22.4c1.6-1.6 4-2 5.6-1" fill="none" stroke="#F7DCA0" stroke-width="1" stroke-linecap="round"/>
+        <path d="M61 27.4c2-2.2 5.4-2.6 7-.6.6 1.8-1 3.2-3.6 3.4-2.2.2-4-1-3.4-2.8z" fill="#E6B76E"/>
+        <path d="M24 41c3 2 6 2.6 9 2" fill="none" stroke="#9A561C" stroke-width="1" stroke-linecap="round" opacity=".5"/>
+      </g>
+    </symbol>
+
+    <!-- Traces laissées sur l'aluminium -->
+    <symbol id="t-ring" viewBox="0 0 120 80">
+      <ellipse cx="61" cy="40" rx="50" ry="23" fill="none" stroke="#A6AAAD" stroke-width="13" opacity=".55"/>
+      <ellipse cx="61" cy="40" rx="50" ry="23" fill="none" stroke="#B8A88E" stroke-width="3" opacity=".35"/>
+      <g data-blobs="crumbs" data-seed="31" data-n="9" data-cx="60" data-cy="42" data-rx="56" data-ry="26"></g>
+    </symbol>
+    <symbol id="t-stick" viewBox="0 0 44 120">
+      <path d="M18 16 Q24 8 30 16 L28 100 Q20 110 12 100 Z" fill="#A6AAAD" opacity=".55"/>
+      <g data-blobs="crumbs" data-seed="37" data-n="6" data-cx="22" data-cy="62" data-rx="16" data-ry="50"></g>
+    </symbol>
+    <symbol id="t-boca" viewBox="0 0 120 80">
+      <ellipse cx="61" cy="53" rx="50" ry="14" fill="#A6AAAD" opacity=".55"/>
+      <ellipse cx="54" cy="55" rx="7" ry="2.2" fill="#A8323A" opacity=".4"/>
+      <g data-blobs="crumbs" data-seed="41" data-n="7" data-cx="56" data-cy="52" data-rx="52" data-ry="20"></g>
+    </symbol>
+    <symbol id="t-bun" viewBox="0 0 100 80">
+      <ellipse cx="51" cy="55" rx="42" ry="13" fill="#A6AAAD" opacity=".55"/>
+      <ellipse cx="51" cy="53" rx="30" ry="9" fill="#B5A688" opacity=".25"/>
+      <g data-blobs="crumbs" data-seed="43" data-n="6" data-cx="50" data-cy="54" data-rx="48" data-ry="20"></g>
+    </symbol>
+
+    <!-- Café (icône de liste) -->
+    <symbol id="b-cup" viewBox="0 0 100 80">
+      <ellipse cx="52" cy="70" rx="34" ry="7" fill="#3a2a1c" opacity=".2"/>
+      <path d="M26 22h48l-6 46H32z" fill="#E9E1D2"/>
+      <path d="M62 22h12l-6 46h-8z" fill="#CFC5B3"/>
+      <ellipse cx="50" cy="22" rx="24" ry="5" fill="#F7F2E8"/>
+      <ellipse cx="50" cy="22.5" rx="20" ry="3.6" fill="#B98A5A"/>
+      <ellipse cx="46" cy="22" rx="9" ry="1.6" fill="#E9CFA6"/>
+      <path d="M34 40h32" stroke="#A8323A" stroke-width="3"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="demo" id="demo" role="region" aria-label="Aviso">
+  <p data-i18n="demo">Propuesta de sitio web hecha por Go Star para El Pandequeso — vista previa no oficial</p>
+  <button type="button" class="demo-x" id="demo-x" aria-label="Cerrar aviso"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2 2l8 8M10 2l-8 8" stroke="currentColor" stroke-width="1.6"/></svg></button>
+</div>
+
+<header class="top">
+  <div class="lang" role="group" aria-label="Idioma">
+    <button type="button" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">|</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+  </div>
+  <button type="button" class="top-bag" data-open-bag><span data-i18n="mybag">Mi bolsa</span> (<span class="bag-n">0</span>)</button>
+</header>
+
+<main>
+  <!-- 1. La plaque -->
+  <section class="hero lambris" id="inicio" aria-labelledby="nombre">
+    <div class="hero-head">
+      <h1 id="nombre" class="name"><span>El</span> <span>Pandequeso</span></h1>
+      <p class="sub" data-i18n="sub">Panadería · Centro Histórico · Cartagena</p>
+    </div>
+
+    <div class="stage">
+      <div class="tray-wrap">
+        <svg class="steam" viewBox="0 0 300 90" aria-hidden="true">
+          <path d="M60 86c-10-14 10-22 0-36s10-22 0-36"/>
+          <path d="M150 86c-10-14 10-22 0-36s10-22 0-36" />
+          <path d="M240 86c-10-14 10-22 0-36s10-22 0-36"/>
+        </svg>
+        <div class="tray" id="tray">
+          <svg class="tray-bg" viewBox="0 0 1000 600" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M34 4H966L998 598H2Z" fill="#8F9499"/>
+            <path d="M40 8H960L986 590H14Z" fill="#BFC3C6"/>
+            <path d="M40 8H960L962 30H38Z" fill="#D9DCDE"/>
+            <path d="M38 30H962L963 40H37Z" fill="#A9AEB2"/>
+            <path d="M40 8L37 40 17 586 14 590Z" fill="#A7ACB0"/>
+            <path d="M960 8L963 40 983 586 986 590Z" fill="#D2D5D8"/>
+            <g filter="url(#f-metal)"><path d="M37 40H963L983 586H17Z" fill="#C2C6C9"/></g>
+            <path d="M560 40H700L470 586H300Z" fill="#C9CDD0" opacity=".7"/>
+            <path d="M740 40H790L600 586H540Z" fill="#C9CDD0" opacity=".55"/>
+            <g clip-path="url(#c-tray)"><g data-blobs="stains" data-seed="3" data-n="14" data-cx="500" data-cy="320" data-rx="470" data-ry="260"></g></g>
+          </svg>
+          <div class="rows" id="rows">
+            <div class="row" data-p="ring"></div>
+            <div class="row" data-p="stick"></div>
+            <div class="row" data-p="boca"></div>
+            <div class="row" data-p="bun"></div>
+          </div>
+          <div class="rim" aria-hidden="true">
+            <svg viewBox="0 0 1000 30" preserveAspectRatio="none">
+              <path d="M0 0H1000V8H0Z" fill="#E7E9EA"/>
+              <path d="M0 8H1000V19H0Z" fill="#D2D5D8"/>
+              <path d="M0 19H1000V25H0Z" fill="#9EA3A7"/>
+              <path d="M0 25H1000V30H0Z" fill="#6F7478"/>
+            </svg>
+            <span class="stamp">EL PANDEQUESO · CL. 34 · CARTAGENA</span>
+          </div>
+
+        </div>
+        <div class="tag" id="tag" role="status" aria-live="polite">
+            <span class="tag-k" id="tag-k">Recién horneado</span>
+            <strong class="tag-t" id="tag-t">Abierto hasta las 8:30 p. m.</strong>
+            <span class="tag-c" id="tag-c"></span>
+          </div>
+        <p class="tray-hint" id="tray-hint" data-i18n="hint">Toque un pan para echarlo en la bolsa.</p>
+      </div>
+
+      <button type="button" class="bag" id="bag" data-open-bag aria-label="Ver mi bolsa">
+        <svg viewBox="0 0 200 270" aria-hidden="true">
+          <ellipse cx="104" cy="262" rx="98" ry="7" fill="#2a1c12" opacity=".45"/>
+          <path d="M28 42h144l-2 10H30z" fill="#7C6038"/>
+          <g id="bag-peek"></g>
+          <path d="M22 50h156l8 206H14z" fill="#C9A774"/>
+          <path d="M178 50l18 10 4 190-14 6z" fill="#A98B59"/>
+          <path d="M178 50l18 10-2 22-16-10z" fill="#B79967"/>
+          <path d="M14 256l9-10h154l9 10z" fill="#B4955F"/>
+          <path d="M24 226h152" stroke="#B0915E" stroke-width="2"/>
+          <path d="M22 50h156l1 30H21z" fill="#D7BB89"/>
+          <path d="M21 80h158" stroke="#A98B59" stroke-width="1.5"/>
+          <path d="M22 50l6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6 6-6 6 6z" fill="#D7BB89"/>
+          <path d="M26 88h148" stroke="#9C7E4E" stroke-width="1.2" stroke-dasharray="4 4"/>
+          <path d="M40 120c30-4 80-5 118 2" fill="none" stroke="#B79967" stroke-width="1" opacity=".7"/>
+          <path d="M34 186c40 3 92 2 132-3" fill="none" stroke="#B79967" stroke-width="1" opacity=".6"/>
+          <text class="bag-count" x="100" y="160" text-anchor="middle" transform="rotate(-5 100 160)">0</text>
+        </svg>
+        <span class="bag-label"><span data-i18n="seebag">Ver mi bolsa</span> (<span class="bag-n">0</span>) <span aria-hidden="true">→</span></span>
+      </button>
+    </div>
+
+    <div class="shelf" aria-hidden="true"></div>
+
+    <div class="infobar">
+      <p class="ib-rating"><b>4,6</b> <span data-i18n="ongoogle">en Google</span> · <span data-i18n="reviews209">209 reseñas</span></p>
+      <p class="ib-addr">Cl. 34 #5-58, El Centro</p>
+      <p class="ib-links">
+        <a href="#bolsa" data-open-bag class="strong-link"><span data-i18n="cta-order">Pedir para recoger</span> <span aria-hidden="true">→</span></a>
+        <a href="#llegar" class="strong-link"><span data-i18n="cta-route">Cómo llegar</span> <span aria-hidden="true">→</span></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- 2. Lo que sale del horno -->
+  <section class="horno lambris" id="horno" aria-labelledby="horno-t">
+    <div class="wrap">
+      <h2 id="horno-t" class="h2" data-i18n="horno-t">Lo que sale del horno</h2>
+      <p class="lede" data-i18n="horno-l">Lo que hay cambia según la horneada del día.</p>
+    </div>
+    <div class="levels" id="levels">
+      <!-- rempli par app.js -->
+    </div>
+    <div class="wrap">
+      <div class="coffee">
+        <svg viewBox="0 0 100 80" aria-hidden="true"><use href="#b-cup"/></svg>
+        <p><b data-i18n="coffee-t">Café: frío o capuchino.</b> <span data-i18n="coffee-d">Para acompañar el pan, en la misma barra.</span></p>
+        <button type="button" class="text-link" data-add="cafe" data-i18n="add">Agregar a la bolsa +</button>
+      </div>
+      <p class="visitors" lang="en"><span class="mono-k">For visitors</span> Bocadillo is a firm guava paste, deep red, sweet and a little tart. Baked inside a soft roll it is the Colombian classic, and the one people here ask for.</p>
+    </div>
+  </section>
+
+  <!-- 3. Por qué entrar -->
+  <section class="porque lambris" aria-labelledby="porque-t">
+    <div class="wrap">
+      <h2 id="porque-t" class="mono-k porque-k" data-i18n="porque-t">Por qué entrar</h2>
+      <ol class="reasons">
+        <li><span class="r-n">01</span><p class="r-big" data-i18n="r1">El pan se hace aquí mismo. El olor sale a la calle.</p></li>
+        <li><span class="r-n">02</span><p class="r-big" data-i18n="r2">Precios de barrio en pleno Centro.</p></li>
+        <li><span class="r-n">03</span><p class="r-big" data-i18n="r3">La panadería de los vecinos.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. Lo que dicen -->
+  <section class="dicen lambris" aria-labelledby="dicen-t">
+    <div class="wrap">
+      <h2 id="dicen-t" class="h2" data-i18n="dicen-t">Lo que dicen</h2>
+      <p class="lede"><b>4,6</b> <span data-i18n="dicen-l">en Google, con 209 reseñas. Algunas, tal cual:</span></p>
+    </div>
+    <div class="cards-shelf">
+      <ul class="cards">
+        <li class="card" style="--r:-2.2deg">
+          <blockquote lang="en">The bread with bocadillo and cheese sticks are the best.</blockquote>
+          <p class="tr" data-tr><span class="mono-k">traducción</span> El pan con bocadillo y los palitos de queso son lo mejor.</p>
+          <p class="who">Juan T. · Google · 2026</p>
+        </li>
+        <li class="card" style="--r:1.6deg">
+          <blockquote lang="en">…drawn to the bakery by the pure aroma of bread being made and cooked inside.</blockquote>
+          <p class="tr" data-tr><span class="mono-k">traducción</span> …atraído a la panadería por el puro aroma del pan que se hace y se hornea adentro.</p>
+          <p class="who">Arthur A. · Google · 2024</p>
+        </li>
+        <li class="card" style="--r:-1deg">
+          <blockquote lang="en">Fantastic little neighborhood bakery.</blockquote>
+          <p class="tr" data-tr><span class="mono-k">traducción</span> Una pequeña panadería de barrio, fantástica.</p>
+          <p class="who">Ronni E. · Google · 2026</p>
+        </li>
+        <li class="card" style="--r:2.4deg">
+          <blockquote lang="en">A must-visit when in Cartagena, especially considering how affordable it is given its central location.</blockquote>
+          <p class="tr" data-tr><span class="mono-k">traducción</span> Una visita obligada en Cartagena, sobre todo por lo económica que es para estar en pleno centro.</p>
+          <p class="who">Afonso L. · Google · 2026</p>
+        </li>
+      </ul>
+      <div class="shelf" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <!-- 5. Cómo llegar -->
+  <div class="floor" aria-hidden="true"><div class="floor-tiles"></div></div>
+  <section class="llegar" id="llegar" aria-labelledby="llegar-t">
+    <div class="wrap llegar-grid">
+      <div class="llegar-info">
+        <h2 id="llegar-t" class="h2 ink" data-i18n="llegar-t">Cómo llegar</h2>
+        <p class="addr">Cl. 34 #5-58, El Centro<br>Cartagena de Indias</p>
+        <p class="near" data-i18n="near">Dentro de la ciudad amurallada, a pasos de la Plaza de los Coches y la Torre del Reloj, cerca de la Plaza de la Aduana.</p>
+        <table class="hours" aria-label="Horario">
+          <caption class="mono-k" data-i18n="hours-t">Horario</caption>
+          <tbody id="hours"></tbody>
+        </table>
+        <p class="now-line" id="now-line"></p>
+        <ul class="contact">
+          <li><a class="strong-link ink" id="maps-link" href="https://www.google.com/maps/search/?api=1&amp;query=El%20Pandequeso%2C%20Cl.%2034%20%235-58%2C%20El%20Centro%2C%20Cartagena" target="_blank" rel="noopener"><span data-i18n="maps">Abrir en Google Maps</span> <span aria-hidden="true">→</span></a></li>
+          <li><a class="strong-link ink" href="https://wa.me/573005051065" target="_blank" rel="noopener">WhatsApp <span aria-hidden="true">→</span></a></li>
+          <li><a class="strong-link ink" href="tel:+573005051065"><span data-i18n="call">Llamar</span> · 300 505 1065</a></li>
+        </ul>
+        <p class="fine" data-i18n="cash">Pago en efectivo en la tienda.</p>
+      </div>
+      <figure class="map">
+        <svg viewBox="0 0 600 460" role="img" aria-labelledby="map-t">
+          <title id="map-t">Plano del Centro: la panadería en la Calle 34, junto a la Plaza de los Coches y la Torre del Reloj, al norte de la Plaza de la Aduana</title>
+          <rect width="600" height="460" fill="#F6EEDF"/>
+          <g transform="translate(0 -26)">
+          <g fill="#EADFCB" stroke="#D3C3A6" stroke-width="1">
+            <path d="M40 60H220L214 150H34Z"/><path d="M240 60H350L346 150H236Z"/><path d="M372 52H560L552 140H470L456 150H372Z"/>
+            <path d="M30 192H186L180 300H160L150 340H24Z"/><path d="M210 192H350L338 290 300 330 250 338 210 340Z"/>
+            <path d="M24 372H150L170 470H18Z"/><path d="M350 370H470L520 300 580 300 584 470H352Z"/>
+            <path d="M470 180H584L582 270 530 276 470 262Z"/>
+          </g>
+          <path d="M339.6 297.4L349.4 300.3 368.5 265.9 400.9 219.9 431.1 181.1 456.6 162.8 427.4 157.7 421.4 176.8 367.7 170.4Z" fill="#E0D0B2" stroke="#B8A483" stroke-width="1.2"/>
+          <path d="M170.3 354.3L194.7 465.6 200 468.7 246.1 408.1 275.2 369 297.5 384.3 338.4 349.7 326.6 334 283.9 342.3 236.6 348.4Z" fill="#E0D0B2" stroke="#B8A483" stroke-width="1.2"/>
+          <path d="M368.5 265.9L388.9 280.1 438.5 209.7 418.1 195.5Z" fill="#8A6A4A" stroke="#2B1F17" stroke-width="1.2"/>
+          <path d="M20 168H372" stroke="#C98B3E" stroke-width="7" stroke-linecap="round"/>
+          </g>
+          <text x="262" y="400" text-anchor="middle" class="m-lbl">Plaza de la Aduana</text>
+          <text x="398" y="168" class="m-lbl" text-anchor="start" transform="rotate(-54 398 168)">Plaza de los Coches</text>
+          <text x="452" y="232" class="m-lbl">Torre del Reloj</text>
+          <text x="54" y="132" class="m-st">CALLE 34</text>
+          <g transform="translate(300 160)">
+            <ellipse cx="0" cy="0" rx="17" ry="12" fill="#C98B3E" stroke="#2B1F17" stroke-width="1.6"/>
+            <ellipse cx="0" cy="-1.5" rx="6.5" ry="4" fill="#F6EEDF" stroke="#2B1F17" stroke-width="1.2"/>
+          </g>
+          <text x="300" y="196" text-anchor="middle" class="m-name">El Pandequeso</text>
+          <text x="300" y="214" text-anchor="middle" class="m-sm">Cl. 34 #5-58</text>
+          <g transform="translate(560 40)">
+            <path d="M0 -16L7 8 0 3 -7 8Z" fill="#2B1F17"/>
+            <text y="24" text-anchor="middle" class="m-lbl">N</text>
+          </g>
+          <path d="M40 440h80" stroke="#2B1F17" stroke-width="1.4"/><path d="M40 435v10M120 435v10" stroke="#2B1F17" stroke-width="1.4"/>
+          <text x="80" y="430" text-anchor="middle" class="m-sm">50 m</text>
+        </svg>
+        <figcaption class="mono-k" data-i18n="map-c">Plano simplificado · datos OpenStreetMap</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p><span class="foot-name">El Pandequeso</span> · <span data-i18n="foot">Panadería de barrio · Cl. 34 #5-58, El Centro, Cartagena</span></p>
+  <p class="foot-demo" data-i18n="foot-demo">Sitio de muestra hecho por Go Star. No es el sitio oficial de la panadería.</p>
+</footer>
+
+<!-- Barre mobile -->
+<nav class="mbar" aria-label="Acciones">
+  <button type="button" data-open-bag class="mbar-bag" id="mbar-bag">
+    <svg viewBox="0 0 40 46" aria-hidden="true"><path d="M5 10h30l2 34H3z" fill="#C9A774"/><path d="M5 10h30v6H5z" fill="#D7BB89"/><path d="M5 10l3-3 3 3 3-3 3 3 3-3 3 3 3-3 3 3 3-3 3 3 3-3 3 3z" fill="#D7BB89"/></svg>
+    <span><span data-i18n="mybag">Mi bolsa</span> (<span class="bag-n">0</span>)</span>
+  </button>
+  <a href="https://wa.me/573005051065" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="#llegar" data-i18n="cta-route">Cómo llegar</a>
+</nav>
+
+<!-- La bolsa -->
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-t">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <h2 id="sheet-t" class="sheet-title" data-i18n="sheet-t">Tu bolsa</h2>
+      <button type="button" class="sheet-x" id="sheet-x" data-i18n="close">Cerrar</button>
+    </div>
+    <p class="sheet-hint" data-i18n="sheet-hint">Toque un pan de la lista para devolverlo a la bandeja.</p>
+    <ul class="blist" id="blist"></ul>
+
+    <fieldset class="when">
+      <legend class="mono-k" data-i18n="when">¿Cuándo pasa a recoger?</legend>
+      <div class="days" role="radiogroup" id="days">
+        <button type="button" role="radio" data-day="0" data-i18n="today">Hoy</button>
+        <button type="button" role="radio" data-day="1" data-i18n="tomorrow">Mañana</button>
+      </div>
+      <label class="fld"><span class="mono-k" data-i18n="time">Hora</span>
+        <select id="slot"></select>
+      </label>
+      <p class="fine" id="slot-note"></p>
+    </fieldset>
+
+    <label class="fld"><span class="mono-k" data-i18n="name">Nombre</span>
+      <input id="fname" type="text" autocomplete="given-name" maxlength="40">
+    </label>
+    <label class="fld"><span class="mono-k" data-i18n="note">Nota (opcional)</span>
+      <textarea id="fnote" rows="2" maxlength="160"></textarea>
+    </label>
+
+    <div class="preview">
+      <span class="mono-k" data-i18n="preview">Así llega el mensaje</span>
+      <p id="msg" class="msg"></p>
+    </div>
+    <a class="wa" id="wa" href="https://wa.me/573005051065" target="_blank" rel="noopener" data-i18n="send">Pedir por WhatsApp</a>
+    <p class="fine" id="wa-err" role="alert"></p>
+    <p class="fine" data-i18n="sheet-fine">Pago en efectivo en la tienda. La panadería le confirma el total por WhatsApp.</p>
+  </div>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
